@@ -1,0 +1,17 @@
+---
+layout: layouts/base.njk
+permalink: /references/
+titrePage: Références, fondations, musées et associations | Lumento
+description: "Fondation Cartier, Bourse de Commerce, Fondation Opale, La Villette, Institut Curie : les références de Lumento depuis 2010, année par année."
+---
+<section class="cadre page">
+<h1>Références</h1>
+<p class="chapeau">{{ references.intro }}</p>
+{% for a in references.annees %}
+<section class="annee">
+<h2>{{ a.annee }}</h2>
+<ul class="principaux">{% for p in a.principaux %}<li><strong>{{ p.nom }}</strong>{% if p.projets %}<span class="gris">{{ p.projets | join(", ") }}</span>{% endif %}</li>{% endfor %}</ul>
+<ul>{% for n in a.autres %}<li>{{ n }}</li>{% endfor %}</ul>
+</section>
+{% endfor %}
+</section>

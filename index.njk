@@ -1,0 +1,24 @@
+---
+layout: layouts/base.njk
+---
+<div class="ouverture">{% picture site.image_accueil, site.image_accueil_alt, "100vw", true %}</div>
+<section class="cadre intro">
+<h1>{{ site.accroche }}</h1>
+<div><p>{{ site.presentation }}</p><p><a class="lien rouge" href="#contact">Parler d’un projet</a></p></div>
+</section>
+<section class="cadre films-accueil">
+<h2>Films choisis</h2>
+<div class="grille">{% cartes collections.accueil %}</div>
+<p><a class="lien" href="/films/">Voir tous les films</a></p>
+</section>
+<section class="fond">
+<div class="cadre bloc">
+<h2>Ce que nous faisons</h2>
+<div class="trois">{% for o in site.offres %}<div><h3>{{ o.titre }}</h3><p>{{ o.texte }}</p><p class="gris">{{ o.exemples }}</p></div>{% endfor %}</div>
+</div>
+</section>
+<section class="cadre bloc">
+<h2>Ils nous ont confié un film</h2>
+<div class="trois clients">{% for c in site.clients %}<ul>{% for n in c %}<li>{{ n }}</li>{% endfor %}</ul>{% endfor %}</div>
+<p><a class="lien" href="/references/">Voir les références, année par année</a></p>
+</section>

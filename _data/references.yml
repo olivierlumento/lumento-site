@@ -1,0 +1,160 @@
+intro: Depuis 2010, nous accompagnons en films des fondations, des musées, des associations et des entreprises. Une sélection, année par année.
+annees:
+- annee: '2026'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Ibrahim Mahama
+  autres:
+  - Fondation Cartier, Galerie Valois
+  - Fondation Dubuffet
+  - Fondation Opale
+  - Art Explora
+  - La Villette
+- annee: '2025'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Exposition Générale
+  - nom: Bourse de Commerce
+    projets:
+    - Minimal
+    - Corps et âmes
+  autres:
+  - Fondation Cartier, Galerie Valois
+  - Maison Cartier
+  - Fondation Dubuffet
+  - Fondation Opale
+  - Fondation EDF
+  - La Villette
+  - Armée de l’Air et de l’Espace
+- annee: '2024'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Olga de Amaral
+    - Matthew Barney
+  - nom: Bourse de Commerce
+    projets:
+    - Arte Povera
+    - Le monde comme il va
+  autres:
+  - Fondation Cartier, Galerie Valois
+  - Fondation Opale
+  - Fondation Bettencourt Schueller
+  - Gagosian
+  - Art Explora
+  - La Villette
+  - Petits Frères des Pauvres
+- annee: '2023'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Bijoy Jain / Studio Mumbai
+    - Ron Mueck
+  - nom: Bourse de Commerce
+    projets:
+    - Mythologies américaines
+    - Avant l’orage
+  autres:
+  - La Villette
+- annee: '2022'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Fabrice Hyber, La Vallée
+    - Graciela Iturbide
+  - nom: Bourse de Commerce
+    projets:
+    - Charles Ray
+    - Une seconde d’éternité
+  autres:
+  - La Villette
+- annee: '2021'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Damien Hirst, Cerisiers en Fleurs
+  - nom: Bourse de Commerce
+    projets:
+    - Ouverture
+  autres:
+  - Gagosian
+  - Institut Curie
+  - Fondation Daniel et Nina Carasso
+  - Les Talens Lyriques
+- annee: '2020'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Sarah Sze
+    - Claudia Andujar, La Lutte Yanomami
+  autres:
+  - Institut Curie
+- annee: '2019'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Nous les Arbres
+  - nom: Bourse de Commerce
+    projets:
+    - Le chantier, avec Tadao Ando
+  autres:
+  - Institut Curie
+  - Les Talens Lyriques
+  - CCI Paris Île-de-France
+- annee: '2018'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Géométries Sud
+    - Junya Ishigami
+  autres:
+  - Mémorial de la Shoah
+  - CCI Paris Île-de-France
+- annee: '2017'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Malick Sidibé, Mali Twist
+    - Autophoto
+  autres:
+  - Audi Talents
+  - Amnesty International
+  - Studio des Acacias
+  - CCI Paris Île-de-France
+  - Fondation de France
+- annee: '2016'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Le Grand Orchestre des Animaux
+  autres:
+  - Mécénat Musical Société Générale
+  - Fondation de France
+- annee: '2015'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Beauté Congo
+  autres:
+  - Fondation de France
+- annee: '2014'
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Les Habitants
+    - Mémoires Vives
+  autres:
+  - Orange, avec le Musée d’Orsay
+  - KissKissBankBank, HelloMerci et Lendopolis
+  - Fondation de France
+  - Bibliothèques Sans Frontières
+- annee: 2010-2013
+  principaux:
+  - nom: Fondation Cartier
+    projets:
+    - Ron Mueck
+    - Histoires de voir
+  autres:
+  - Fondation de France

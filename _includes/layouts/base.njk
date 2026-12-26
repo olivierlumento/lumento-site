@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ titrePage or site.titre }}</title>
+<meta name="description" content="{{ description or site.description }}">
+{%- if not site.indexable or horsIndex %}
+<meta name="robots" content="noindex">
+{%- endif %}
+<link rel="canonical" href="{{ page.url | absolu(site.url) }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumento">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="{{ titrePage or site.titre }}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:url" content="{{ page.url | absolu(site.url) }}">
+<meta property="og:image" content="{% ogimage image or site.image_accueil, site.url %}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="evite" href="#contenu">Aller au contenu</a>
+<header class="cadre tete">
+<a class="logo" href="/">lumento</a>
+<nav aria-label="Menu principal">
+{%- for l in [["/films/","Films"],["/references/","Références"],["/a-propos/","À propos"]] %}
+<a href="{{ l[0] }}"{% if (page.url or "").startsWith(l[0]) %} aria-current="page"{% endif %}>{{ l[1] }}</a>
+{%- endfor %}
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="contenu">
+{{ content | safe }}
+</main>
+<section id="contact" class="contact">
+<div class="cadre">
+<h2>{{ site.contact_titre }}</h2>
+<div>
+<p><strong>{{ site.contact_nom }}</strong><br>{{ site.contact_role }}</p>
+<p><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="tel:{{ site.telephone | sansProtocoleTel }}">{{ site.telephone }}</a></p>
+</div>
+</div>
+</section>
+<footer class="cadre pied">
+<p>Lumento, {{ site.villes }}</p>
+<p><a href="{{ site.instagram }}">Instagram</a>{% if site.linkedin %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}<a href="/mentions-legales/">Mentions légales</a></p>
+</footer>
+<script src="/assets/video.js" defer></script>
+</body>
+</html>

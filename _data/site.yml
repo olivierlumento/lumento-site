@@ -1,0 +1,32 @@
+# Passer à true le jour de la mise en ligne sur lumento.fr : Google pourra alors indexer le site
+indexable: false
+url: https://lumento.fr
+nom: Lumento
+titre: Lumento, société de production de films pour l’art, la culture et les savoir-faire
+description: Lumento écrit, réalise et produit des films pour les fondations, les mécénats, les institutions culturelles et les grandes associations. Paris, Lyon, Toulouse.
+accroche: Des films pour l’art, la culture, les savoir-faire et ceux qui les font vivre.
+presentation: Lumento écrit, réalise et produit des films pour les fondations, les mécénats, les institutions culturelles et les grandes associations. Une société fondée à Paris en 2012.
+image_accueil: /images/films/issy-la-tour-aux-figures/IssyTourFigures_Screenshot_014.jpg
+image_accueil_alt: La Tour aux figures de Jean Dubuffet dans le parc de l’Île Saint-Germain, à Issy-les-Moulineaux
+offres:
+  - titre: Pour vos expositions
+    texte: "Des films conçus pour être vus dans le parcours, face aux œuvres : portraits d’artistes, archives, récit d’un lieu ou d’une collection."
+    exemples: Musée Français de la Carte à Jouer, Triennale Milano
+  - titre: Pour votre site et vos réseaux
+    texte: Des séries courtes, des entretiens et des coulisses, écrits avec la même exigence qu’un film long, et déclinés dans les formats dont vous avez besoin.
+    exemples: Fondation Cartier, Bourse de Commerce
+  - titre: Pour vos projets exceptionnels
+    texte: Des documentaires pour un anniversaire, un chantier, une cause ou une aventure humaine. Nous en suivons toutes les étapes, de l’écriture à la diffusion.
+    exemples: France 3, arte.tv
+clients:
+  - [Fondation Cartier pour l’art contemporain, Fondation Dubuffet, Fondation Bettencourt Schueller, Fondation de France, Fondation Daniel et Nina Carasso, Fondation EDF, Fondation Opale]
+  - [Bourse de Commerce – Pinault Collection, Gagosian, La Villette, Art Explora, Les Talens Lyriques, Mémorial de la Shoah]
+  - [Institut Curie, Amnesty International, Greenpeace, Petits Frères des Pauvres, Bibliothèques Sans Frontières]
+contact_titre: Une exposition, une série, un documentaire ? Parlons-en.
+contact_nom: Olivier Lambert
+contact_role: Réalisateur et producteur
+email: contact@lumento.fr
+telephone: 06 70 32 84 15
+villes: Paris, Lyon, Toulouse
+instagram: https://www.instagram.com/lumento_films
+linkedin: ""

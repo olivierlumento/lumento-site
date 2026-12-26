@@ -1,0 +1,6 @@
+---
+pagination: { data: collections.redirections, size: 1, alias: r }
+permalink: "{{ r.de }}index.html"
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Lumento</title><link rel="canonical" href="{{ r.vers | absolu(site.url) }}"><meta http-equiv="refresh" content="0; url={{ r.vers | htmlBaseUrl }}"></head><body><p><a href="{{ r.vers }}">Continuer</a></p></body></html>

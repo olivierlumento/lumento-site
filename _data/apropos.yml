@@ -1,0 +1,22 @@
+titre: Une société de production, née du journalisme.
+description: "Lumento, société de production fondée à Paris en 2012 par Olivier Lambert et Thomas Salva : l’équipe, les métiers, la méthode."
+chapeau: Lumento a été fondée à Paris en 2012 par Olivier Lambert et Thomas Salva. Nous produisons et réalisons des films pour les fondations, les mécénats, les associations et les institutions.
+texte: |-
+  Pour le cinéma, la télévision, le web ou les expositions, nos films durent de 12 secondes à 90 minutes, à l’unité ou en série. Nous y mettons la rigueur du journalisme et le temps du documentaire.
+
+  Nous travaillons avec le monde de l’art depuis nos débuts : la Fondation Cartier depuis 2012, la Bourse de Commerce depuis son chantier. Nous avons aussi suivi l’installation de la Fondation Cartier place du Palais-Royal.
+
+  Lumento est une structure souple, en lien direct avec ses commanditaires. Réactifs et créatifs, droits et adroits, attentifs et attentionnés.
+equipe:
+  - { nom: Olivier Lambert, role: "Fondateur, réalisateur et producteur" }
+  - { nom: Thomas Salva, role: "Fondateur, réalisateur" }
+  - { nom: Camille Dhont, role: Directrice de production }
+  - { nom: Guillaume Carrel-Billiard, role: Chargé de production et vidéaste }
+  - { nom: Justin Vicat-Blanc, role: Vidéaste et monteur }
+metiers_titre: Avec nous, film après film
+metiers_texte: Pour chaque film, nous réunissons des chefs opérateurs, ingénieurs du son, monteurs, étalonneurs, graphistes et motion designers indépendants.
+collaborateurs:
+  - { metier: Graphisme, noms: Jean-Philippe Gras }
+  - { metier: Motion design, noms: Mathieu Garcia }
+  - { metier: Montage et motion design, noms: Cléo Biron-Rivoire }
+  - { metier: Image et drone, noms: Frédéric Lecat }

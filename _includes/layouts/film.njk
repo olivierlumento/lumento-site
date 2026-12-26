@@ -1,0 +1,50 @@
+---
+layout: layouts/base.njk
+---
+<section class="cadre titre-film">
+{% if client %}<p class="gris">{{ client }}</p>{% endif %}
+<h1>{{ titre }}</h1>
+<p>{{ format }}, {{ annee }}</p>
+</section>
+<div class="cadre">
+{%- set v = video | video %}
+{%- if v and v.embed %}
+<a class="video" href="{{ video }}" data-embed="{{ v.embed }}" data-titre="{{ titre }}">
+{% picture photos[0].image, photos[0].legende or ("Image du film " + titre), "(max-width: 1240px) 100vw, 1192px", true %}
+<span><svg aria-hidden="true" width="16" height="18" viewBox="0 0 16 18"><path d="M0 0 L16 9 L0 18 Z"/></svg>Voir la vidéo</span>
+</a>
+{%- else %}
+<div class="video">{% picture photos[0].image, photos[0].legende or ("Image du film " + titre), "(max-width: 1240px) 100vw, 1192px", true %}</div>
+{%- endif %}
+</div>
+<section class="cadre recit">
+<div class="texte">{{ content | safe }}</div>
+<div class="notes">
+<div><h2>Réalisation</h2><p>{{ realisation }}</p></div>
+{% if vu %}<div><h2>Où il a été vu</h2><p>{{ vu }}</p></div>{% endif %}
+{% if regarder %}<div><h2>Voir le film en entier</h2><p class="liens">{% for r in regarder %}<a href="{{ r.lien }}">{{ r.plateforme }}</a>{% endfor %}</p></div>{% endif %}
+{% if presse %}<div><h2>Dans la presse</h2><p class="liens">{% for p in presse %}<a href="{{ p.lien }}" title="{{ p.titre }}">{{ p.source }}</a>{% endfor %}</p></div>{% endif %}
+</div>
+</section>
+{% if photos.length > 1 %}
+<section class="cadre images" aria-label="Images du film">
+{%- for p in photos %}{% if not loop.first %}
+<figure>{% picture p.image, p.legende or ("Image du film " + titre), "(max-width: 900px) 100vw, 590px" %}{% if p.legende %}<figcaption>{{ p.legende }}</figcaption>{% endif %}</figure>
+{%- endif %}{% endfor %}
+</section>
+{% endif %}
+{% if credits.length > 1 or prix %}
+<section class="fond">
+<div class="cadre generique">
+<h2>Générique</h2>
+<div>
+<dl>{% for c in credits %}<div><dt>{{ c.role }}</dt><dd>{{ c.nom }}</dd></div>{% endfor %}</dl>
+{% if prix %}<h3>Prix</h3><ul>{% for p in prix %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
+</div>
+</div>
+</section>
+{% endif %}
+<section class="cadre bloc">
+<h2>À voir aussi</h2>
+<div class="grille">{% cartes collections.films | voisins(page.url, rubrique) %}</div>
+</section>

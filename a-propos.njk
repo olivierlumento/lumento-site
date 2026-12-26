@@ -1,0 +1,20 @@
+---
+layout: layouts/base.njk
+permalink: /a-propos/
+titrePage: À propos, une société de production à Paris, Lyon et Toulouse | Lumento
+eleventyComputed:
+  description: "{{ apropos.description }}"
+---
+<section class="cadre page">
+<h1>{{ apropos.titre }}</h1>
+<div class="recit sans-marge"><div class="texte"><p>{{ apropos.chapeau }}</p>{{ apropos.texte | paragraphes | safe }}</div></div>
+</section>
+<section class="fond"><div class="cadre bloc">
+<h2>L’équipe</h2>
+<ul class="equipe">{% for p in apropos.equipe %}<li><strong>{{ p.nom }}</strong><span class="gris">{{ p.role }}</span></li>{% endfor %}</ul>
+</div></section>
+<section class="cadre bloc">
+<h2>{{ apropos.metiers_titre }}</h2>
+<p class="chapeau">{{ apropos.metiers_texte }}</p>
+<dl class="metiers">{% for c in apropos.collaborateurs %}<div><dt>{{ c.metier }}</dt><dd>{{ c.noms }}</dd></div>{% endfor %}</dl>
+</section>

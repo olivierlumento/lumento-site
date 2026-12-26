@@ -1,0 +1,58 @@
+# Configuration de l'outil de mise à jour (Pages CMS, app.pagescms.org)
+media: { input: images, output: /images }
+content:
+  - name: films
+    label: Films
+    type: collection
+    path: content/films
+    filename: '{primary}.md'
+    exclude: [films.11tydata.js]
+    view: { fields: [titre, client, annee, rubrique, visible], primary: titre, sort: [annee, titre, ordre], search: [titre, client], default: { sort: annee, order: desc } }
+    fields:
+      - { name: titre, label: Titre, type: string, required: true }
+      - { name: visible, label: Afficher sur le site, type: boolean, default: true }
+      - { name: client, label: Client ou diffuseur, type: string, description: "Laisse vide pour une production indépendante." }
+      - { name: annee, label: Année, type: string, required: true }
+      - { name: format, label: Format, type: string, description: "Ex. Documentaire, 52 min" }
+      - { name: rubrique, label: Rubrique, type: select, required: true, options: { values: [Art et culture, Histoires humaines, Documentaires de marque] } }
+      - { name: ordre, label: Ordre dans la rubrique, type: number, description: "Le plus petit numéro passe en premier." }
+      - { name: accueil, label: Place sur l’accueil, type: number, description: "1 à 6. Vide : le film n’est pas sur l’accueil." }
+      - { name: realisation, label: Réalisation, type: string }
+      - { name: video, label: Lien de la vidéo, type: string, description: "Vimeo ou YouTube. Attention, ce lien devient public." }
+      - { name: vu, label: Où il a été vu, type: string }
+      - { name: photos, label: Photos, type: object, list: true, description: "La première sert d’image principale.", fields: [{ name: image, label: Image, type: image }, { name: legende, label: Légende, type: string }] }
+      - { name: regarder, label: Voir le film en entier, type: object, list: true, fields: [{ name: plateforme, label: Plateforme, type: string }, { name: lien, label: Lien, type: string }] }
+      - { name: presse, label: Presse, type: object, list: true, fields: [{ name: source, label: Média, type: string }, { name: titre, label: Titre de l’article, type: string }, { name: lien, label: Lien, type: string }] }
+      - { name: prix, label: Prix, type: string, list: true }
+      - { name: credits, label: Générique, type: object, list: true, fields: [{ name: role, label: Rôle, type: string }, { name: nom, label: Nom, type: string }] }
+      - { name: anciennes_urls, label: Anciennes adresses (ne pas toucher), type: string, list: true }
+      - { name: body, label: Texte, type: text }
+  - name: references
+    label: Références
+    type: file
+    path: _data/references.yml
+    format: yaml
+    fields:
+      - { name: intro, label: Introduction, type: text }
+      - name: annees
+        label: Années
+        type: object
+        list: true
+        fields:
+          - { name: annee, label: Année, type: string }
+          - { name: principaux, label: Clients avec projets, type: object, list: true, fields: [{ name: nom, label: Client, type: string }, { name: projets, label: Projets, type: string, list: true }] }
+          - { name: autres, label: Autres clients (nom seul), type: string, list: true }
+  - name: apropos
+    label: À propos
+    type: file
+    path: _data/apropos.yml
+    format: yaml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: description, label: Description pour Google, type: text }
+      - { name: chapeau, label: Introduction, type: text }
+      - { name: texte, label: Texte, type: text }
+      - { name: equipe, label: Équipe, type: object, list: true, fields: [{ name: nom, label: Nom, type: string }, { name: role, label: Rôle, type: string }] }
+      - { name: metiers_titre, label: Titre des collaborateurs, type: string }
+      - { name: metiers_texte, label: Texte des collaborateurs, type: text }
+      - { name: collaborateurs, label: Collaborateurs, type: object, list: true, fields: [{ name: metier, label: Métier, type: string }, { name: noms, label: Noms, type: string }] }

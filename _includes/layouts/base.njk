@@ -39,14 +39,14 @@
 <div class="cadre">
 <h2>{{ site.contact_titre }}</h2>
 <div>
-<p><strong>{{ site.contact_nom }}</strong><br>{{ site.contact_role }}</p>
-<p><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="tel:{{ site.telephone | sansProtocoleTel }}">{{ site.telephone }}</a></p>
+{% if site.contact_nom %}<p><strong>{{ site.contact_nom }}</strong><br>{{ site.contact_role }}</p>
+{% endif %}<p><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="tel:{{ site.telephone | sansProtocoleTel }}">{{ site.telephone }}</a></p>
 </div>
 </div>
 </section>
 <footer class="cadre pied">
 <p>Lumento, {{ site.villes }}</p>
-<p><a href="{{ site.instagram }}">Instagram</a>{% if site.linkedin %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}<a href="/mentions-legales/">Mentions légales</a></p>
+<p>{% if site.instagram %}<a href="{{ site.instagram }}">Instagram</a>{% endif %}{% if site.linkedin %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}<a href="/mentions-legales/">Mentions légales</a></p>
 </footer>
 <script src="/assets/video.js" defer></script>
 </body>

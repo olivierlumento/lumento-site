@@ -47,7 +47,9 @@ export default function (cfg) {
   cfg.addFilter("video", videoInfo);
   cfg.addFilter("sansProtocoleTel", (t) => "+33" + String(t).replace(/\D/g, "").replace(/^0/, ""));
   cfg.addFilter("voisins", (films, url, rubrique) => {
-    const autres = films.filter((f) => f.url !== url);
+    // Les films qui suivent dans la même rubrique, puis les autres
+    const n = films.findIndex((f) => f.url === url);
+    const autres = [...films.slice(n + 1), ...films.slice(0, Math.max(n, 0))];
     return [...autres.filter((f) => f.data.rubrique === rubrique), ...autres.filter((f) => f.data.rubrique !== rubrique)].slice(0, 3);
   });
   cfg.addFilter("paragraphes", (s) => String(s || "").trim().split(/\n\s*\n/).map((p) => `<p>${esc(p)}</p>`).join("\n"));
@@ -60,7 +62,7 @@ export default function (cfg) {
   cfg.addShortcode("annee", () => String(new Date().getFullYear()));
   cfg.addAsyncShortcode("picture", picture);
   cfg.addAsyncShortcode("cartes", async (films) => (await Promise.all(films.map(async (f) => `<a class="carte" href="${f.url}">
-${await picture(f.data.photos?.[0]?.image, "", "(max-width: 760px) 100vw, 400px")}
+${await picture(f.data.vignette || f.data.photos?.[0]?.image, "", "(max-width: 760px) 100vw, 400px")}
 <span><span class="gris">${esc(f.data.client || "Production indépendante")}</span><span class="nom">${esc(f.data.titre)}</span><span class="gris">${esc(f.data.format)}, ${esc(f.data.annee)}</span></span>
 </a>`))).join("\n"));
   cfg.addAsyncShortcode("ogimage", async (src, base) => {

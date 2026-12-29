@@ -5,10 +5,12 @@ annee: '2019'
 format: Série d’animation, 10 × 3 min
 rubrique: Histoires humaines
 ordre: 5
-visible: false
+visible: true
 realisation: Franck Courchamp et Clément Morin
 video: https://www.youtube.com/watch?v=stCxLxBMjYA
-photos: []
+photos:
+- image: /images/films/une-espece-a-part/une-espece-a-part-01.jpg
+- image: /images/films/une-espece-a-part/une-espece-a-part-02.jpg
 credits:
 - role: Production
   nom: Lumento

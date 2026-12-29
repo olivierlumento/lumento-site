@@ -2,7 +2,7 @@
 titre: Issy, la Tour aux figures
 client: Fondation Dubuffet, Département des Hauts-de-Seine
 annee: '2025'
-format: Film d’exposition, 25 min
+format: Documentaire d’exposition, 25 min
 rubrique: Art et culture
 ordre: 1
 visible: true
@@ -58,8 +58,6 @@ credits:
   nom: Lumento – Olivier Lambert et Camille Dhont pour le Musée Français de la Carte à Jouer, le Département des Hauts-de-Seine et la Fondation Dubuffet
 ---
 
-À la fois sculpture, architecture et dédale, la Tour aux figures de Jean Dubuffet est l’une des rares œuvres monumentales et habitables du patrimoine français.
+« Issy, la Tour aux figures » raconte le projet éponyme de l’artiste français Jean Dubuffet, œuvre unique en son genre, installée au cœur du parc de l’Île Saint-Germain à Issy-les-Moulineaux. À la fois sculpture, architecture et dédale sensoriel, cette Tour est l’une des seules œuvres contemporaines monumentales et habitables du patrimoine français.
 
-Pour ses 40 ans, l’exposition du Musée Français de la Carte à Jouer retrace son histoire. Le film en clôt le parcours.
-
-Il suit l’aventure depuis la maquette en polystyrène sculptée en 1967 jusqu’à la réouverture au public en 2020 : la commande publique de 1983, la construction après la mort de l’artiste, le classement monument historique, la rénovation. Des archives inédites y répondent aux témoignages de ceux qui ont construit, défendu et restauré la Tour, et à des images tournées aujourd’hui, du ciel et de l’intérieur.
+À travers des archives inédites, les témoignages d’acteurs clés de ce projet et des prises de vue réelles de la Tour aujourd’hui, ce documentaire célèbre une œuvre vivante, préservée par les efforts conjoints de la Fondation Dubuffet, de la commune d’Issy-les-Moulineaux et du Département des Hauts-de-Seine.

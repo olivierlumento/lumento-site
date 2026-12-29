@@ -4,11 +4,13 @@ client: Audi Talents
 annee: '2017'
 format: Documentaire, 18 min
 rubrique: Art et culture
-ordre: 14
-visible: false
+ordre: 18
+visible: true
 realisation: Quentin Labail et Olivier Lambert
 video: https://www.youtube.com/watch?v=s60DeYKw0tA
-photos: []
+photos:
+- image: /images/films/gabriel-yared/gabriel-yared-01.jpg
+- image: /images/films/gabriel-yared/gabriel-yared-02.jpg
 credits:
 - role: Production
   nom: Lumento

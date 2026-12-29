@@ -7,7 +7,8 @@ rubrique: Histoires humaines
 ordre: 7
 visible: false
 realisation: Clara Beaudoux
-photos: []
+photos:
+- image: /images/films/madeleine-project/madeleine-project-01.jpg
 credits:
 - role: Production
   nom: Lumento

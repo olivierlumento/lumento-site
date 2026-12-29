@@ -5,9 +5,11 @@ annee: '2018'
 format: Documentaire interactif
 rubrique: Histoires humaines
 ordre: 6
-visible: false
+visible: true
 realisation: Falk Bretschneider, Julie Claustre, Isabelle Heullant-Donat et Élisabeth Lusset
-photos: []
+photos:
+- image: /images/films/le-cloitre-et-la-prison/le-cloitre-et-la-prison-01.jpg
+- image: /images/films/le-cloitre-et-la-prison/le-cloitre-et-la-prison-02.jpg
 credits:
 - role: Production
   nom: Lumento

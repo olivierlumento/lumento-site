@@ -5,6 +5,6 @@ export default {
   eleventyComputed: {
     titrePage: (d) => `${d.titre}${d.client ? ", " + d.client : ""} | Lumento`,
     description: (d) => d.description || net(`${d.titre}. ${d.format}, ${d.annee}${d.client ? ", " + d.client : ""}. Réalisation : ${d.realisation}. Production Lumento.`),
-    image: (d) => (d.photos && d.photos[0] && d.photos[0].image) || "",
+    image: (d) => d.vignette || (d.photos && d.photos[0] && d.photos[0].image) || "",
   },
 };

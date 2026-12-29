@@ -4,7 +4,7 @@ client: Fondation Cartier, Triennale Milano
 annee: '2023'
 format: Film d’exposition, 14 min
 rubrique: Art et culture
-ordre: 6
+ordre: 16
 visible: true
 realisation: Olivier Lambert
 video: https://vimeo.com/837602488

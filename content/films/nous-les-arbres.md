@@ -2,7 +2,7 @@
 titre: Nous les Arbres
 client: Fondation Cartier pour l’art contemporain
 annee: '2019'
-format: Web-série, 6 × 6 min
+format: Web-série documentaire, 6 × 6 min
 rubrique: Art et culture
 ordre: 2
 visible: true
@@ -36,4 +36,6 @@ anciennes_urls:
 - /projects/nous-les-arbres/
 ---
 
-Francis Hallé, Luiz Zerbini, Afonso Tostes, Fabrice Hyber, Stefano Mancuso et Thijs Biersteker, six artistes et scientifiques de l’exposition « Nous les Arbres », se prêtent au jeu de portraits vidéo dans une web-série en six épisodes, qui dévoilent leur rapport au monde végétal.
+À l’occasion de l’exposition phare de la Fondation Cartier « Nous les Arbres », Lumento a produit une série de six portraits vidéo d’artistes et de scientifiques au cœur de l’exposition : Francis Hallé, Luiz Zerbini, Afonso Tostes, Fabrice Hyber, Stefano Mancuso et Thijs Biersteker.
+
+Chaque épisode offre un aperçu intime de leur relation avec le monde végétal : leurs obsessions, leurs méthodes, leur émerveillement. Ensemble, les six films prolongent l’expérience de l’exposition au-delà de ses murs, et offrent au public une entrée plus profonde et plus personnelle dans les idées qu’elle explorait.

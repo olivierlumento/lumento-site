@@ -6,7 +6,8 @@ layout: layouts/base.njk
 <h1>{{ titre }}</h1>
 <p>{{ format }}, {{ annee }}</p>
 </section>
-<div class="cadre">
+{% if vertical %}<div class="cadre verticales">{% for p in photos %}{% picture p.image, p.legende or ("Image du film " + titre), "(max-width: 760px) 50vw, 280px", loop.first %}{% endfor %}</div>
+{% else %}<div class="cadre">
 {%- set v = video | video %}
 {%- if v and v.embed %}
 <a class="video" href="{{ video }}" data-embed="{{ v.embed }}" data-titre="{{ titre }}">
@@ -16,17 +17,17 @@ layout: layouts/base.njk
 {%- else %}
 <div class="video">{% picture photos[0].image, photos[0].legende or ("Image du film " + titre), "(max-width: 1240px) 100vw, 1192px", true %}</div>
 {%- endif %}
-</div>
+</div>{% endif %}
 <section class="cadre recit">
 <div class="texte">{{ content | safe }}</div>
 <div class="notes">
 <div><h2>Réalisation</h2><p>{{ realisation }}</p></div>
 {% if vu %}<div><h2>Où il a été vu</h2><p>{{ vu }}</p></div>{% endif %}
-{% if regarder %}<div><h2>Voir le film en entier</h2><p class="liens">{% for r in regarder %}<a href="{{ r.lien }}">{{ r.plateforme }}</a>{% endfor %}</p></div>{% endif %}
+{% if regarder %}<div><h2>{% if vertical %}Voir le film{% else %}Voir le film en entier{% endif %}</h2><p class="liens">{% for r in regarder %}<a href="{{ r.lien }}">{{ r.plateforme }}</a>{% endfor %}</p></div>{% endif %}
 {% if presse %}<div><h2>Dans la presse</h2><p class="liens">{% for p in presse %}<a href="{{ p.lien }}" title="{{ p.titre }}">{{ p.source }}</a>{% endfor %}</p></div>{% endif %}
 </div>
 </section>
-{% if photos.length > 1 %}
+{% if photos.length > 1 and not vertical %}
 <section class="cadre images" aria-label="Images du film">
 {%- for p in photos %}{% if not loop.first %}
 <figure>{% picture p.image, p.legende or ("Image du film " + titre), "(max-width: 900px) 100vw, 590px" %}{% if p.legende %}<figcaption>{{ p.legende }}</figcaption>{% endif %}</figure>

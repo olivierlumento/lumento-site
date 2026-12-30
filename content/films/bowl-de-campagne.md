@@ -4,8 +4,9 @@ client: ''
 annee: '2019'
 format: Documentaire, 21 min
 rubrique: Histoires humaines
-ordre: 5
+ordre: 6
 visible: true
+selection: true
 realisation: Olivier Lambert
 video: https://vimeo.com/358332737
 vu: Plus de 15 sélections en festivals

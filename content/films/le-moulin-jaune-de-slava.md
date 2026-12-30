@@ -4,8 +4,9 @@ client: Great Big Story, CNN
 annee: '2017'
 format: Mini-documentaire, 2 min 30
 rubrique: Art et culture
-ordre: 19
+ordre: 35
 visible: true
+selection: false
 realisation: Quentin Labail et Antoine Prévost
 video: https://www.youtube.com/watch?v=BCdcgeao9d8
 vu: Great Big Story (CNN), sous le titre « Step Inside a Trippy, Real-Life Wonderland »

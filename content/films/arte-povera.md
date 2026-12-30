@@ -4,8 +4,9 @@ client: Bourse de Commerce – Pinault Collection
 annee: '2024'
 format: Visite d’exposition, 1 min 30
 rubrique: Art et culture
-ordre: 10
+ordre: 24
 visible: true
+selection: false
 realisation: Olivier Lambert
 vu: Site et réseaux sociaux de la Bourse de Commerce
 vertical: true

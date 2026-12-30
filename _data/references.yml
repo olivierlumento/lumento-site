@@ -1,168 +1,111 @@
-intro: Depuis 2010, nous accompagnons en films des fondations, des musées, des associations et des entreprises. Une sélection, année par année.
-annees:
-- annee: '2026'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Ibrahim Mahama
-  autres:
-  - Fondation Cartier, Galerie Valois
-  - Fondation Dubuffet
-  - Fondation Opale
-  - Art Explora
-  - La Villette
-- annee: '2025'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Exposition Générale
-  - nom: Bourse de Commerce
-    projets:
-    - Minimal
-    - Corps et âmes
-  autres:
-  - Fondation Cartier, Galerie Valois
-  - Maison Cartier
-  - Fondation Dubuffet
-  - Fondation Opale
-  - Fondation EDF
-  - La Villette
-  - Armée de l’Air et de l’Espace
-- annee: '2024'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Olga de Amaral
-    - Matthew Barney
-  - nom: Bourse de Commerce
-    projets:
-    - Arte Povera
-    - Le monde comme il va
-  autres:
-  - Fondation Cartier, Galerie Valois
-  - Fondation Opale
-  - Fondation Bettencourt Schueller
-  - Gagosian
-  - Art Explora
-  - La Villette
-  - Petits Frères des Pauvres
-- annee: '2023'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Bijoy Jain / Studio Mumbai
-    - Ron Mueck
-  - nom: Bourse de Commerce
-    projets:
-    - Mythologies américaines
-    - Avant l’orage
-  autres:
-  - La Villette
-- annee: '2022'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Fabrice Hyber, La Vallée
-    - Graciela Iturbide
-  - nom: Bourse de Commerce
-    projets:
-    - Charles Ray
-    - Une seconde d’éternité
-  autres:
-  - La Villette
-- annee: '2021'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Damien Hirst, Cerisiers en Fleurs
-  - nom: Bourse de Commerce
-    projets:
-    - Ouverture
-  autres:
-  - Comité Colbert
-  - Gagosian
-  - Institut Curie
-  - Fondation Daniel et Nina Carasso
-  - Les Talens Lyriques
-- annee: '2020'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Sarah Sze
-    - Claudia Andujar, La Lutte Yanomami
-  autres:
-  - Comité Colbert
-  - Institut Curie
-- annee: '2019'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Nous les Arbres
-  - nom: Bourse de Commerce
-    projets:
-    - Le chantier, avec Tadao Ando
-  autres:
-  - Comité Colbert
-  - Audi Talents
-  - ESCP
-  - Institut Curie
-  - Les Talens Lyriques
-  - CCI Paris Île-de-France
-- annee: '2018'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Géométries Sud
-    - Junya Ishigami
-  autres:
-  - Comité Colbert
-  - Mémorial de la Shoah
-  - CCI Paris Île-de-France
-- annee: '2017'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Malick Sidibé, Mali Twist
-    - Autophoto
-  autres:
-  - Great Big Story, CNN
-  - Audi Talents
-  - Amnesty International
-  - Studio des Acacias
-  - CCI Paris Île-de-France
-  - Fondation de France
-- annee: '2016'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Le Grand Orchestre des Animaux
-  autres:
-  - Action Emploi Réfugiés, UNHCR
-  - Mécénat Musical Société Générale
-  - Fondation de France
-- annee: '2015'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Beauté Congo
-  autres:
-  - Fondation de France
-- annee: '2014'
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Les Habitants
-    - Mémoires Vives
-  autres:
-  - Orange, avec le Musée d’Orsay
-  - KissKissBankBank, HelloMerci et Lendopolis
-  - Fondation de France
-  - Bibliothèques Sans Frontières
-- annee: 2010-2013
-  principaux:
-  - nom: Fondation Cartier
-    projets:
-    - Ron Mueck
-    - Histoires de voir
-  autres:
-  - Fondation de France
+intro: Depuis 2010, nous accompagnons des fondations, des musées, des associations et des entreprises, souvent pendant plusieurs années.
+partenaires:
+- nom: Fondation Cartier pour l’art contemporain
+  periode: depuis 2012
+  texte: Toutes les expositions, en films courts, en web-séries ou en documentaires, et le chantier du Palais-Royal.
+  projets: Exposition Générale, Ibrahim Mahama, Olga de Amaral, Matthew Barney, Bijoy Jain, Ron Mueck, Fabrice Hyber, Graciela Iturbide, Damien Hirst, Claudia Andujar, Sarah Sze, Nous les Arbres, Géométries Sud, Junya Ishigami, Malick Sidibé, Autophoto, Le Grand Orchestre des Animaux, Beauté Congo
+  film: chantier-palais-royal
+- nom: Bourse de Commerce – Pinault Collection
+  periode: depuis 2018
+  texte: Entretiens d’artistes, capsules et coulisses d’exposition, et le chantier avec Tadao Ando.
+  projets: Minimal, Corps et âmes, Arte Povera, Le monde comme il va, Mythologies américaines, Avant l’orage, Une seconde d’éternité, Charles Ray, Ouverture
+  film: meg-webster
+- nom: Fondation de France
+  periode: 2010-2017
+  texte: Plus de 50 films à la rencontre de projets soutenus partout en France.
+  projets: Grand âge, logement, handicap, maladies psychiques, décrochage scolaire, prison, environnement, culture
+familles:
+- titre: Fondations et mécénats
+  clients:
+  - nom: Fondation Dubuffet
+    periode: depuis 2025
+    film: issy-la-tour-aux-figures
+  - nom: Fondation Opale
+    periode: depuis 2024
+    film: voeux-fondation-opale
+  - nom: Art Explora
+    periode: depuis 2024
+  - nom: Fondation groupe EDF
+    periode: '2025'
+    film: morgane-tschiember
+  - nom: Fondation Bettencourt Schueller
+    periode: '2024'
+  - nom: Fondation Daniel et Nina Carasso
+    periode: '2021'
+  - nom: Mécénat Musical Société Générale
+    periode: '2016'
+    film: playing-for-philharmonie
+- titre: Musées, galeries et scènes
+  clients:
+  - nom: La Villette
+    periode: depuis 2022
+  - nom: Gagosian
+    periode: 2021, 2024
+    film: tatiana-trouve
+  - nom: Les Talens Lyriques
+    periode: 2019, 2021
+  - nom: Mémorial de la Shoah
+    periode: '2018'
+  - nom: Studio des Acacias
+    periode: '2017'
+  - nom: Musée d’Orsay, avec Orange
+    periode: '2014'
+- titre: Associations, ONG et santé
+  clients:
+  - nom: Petits Frères des Pauvres
+    periode: '2024'
+  - nom: Greenpeace
+    periode: '2021'
+  - nom: Institut Curie
+    periode: 2019-2021
+  - nom: Amnesty International
+    periode: '2017'
+  - nom: Action Emploi Réfugiés, UNHCR
+    periode: '2016'
+    film: they-say-refugee-we-say-talent
+  - nom: Bibliothèques Sans Frontières
+    periode: '2014'
+- titre: Institutions et enseignement
+  clients:
+  - nom: Armée de l’Air et de l’Espace
+    periode: '2025'
+    film: envole-toi
+  - nom: Département des Hauts-de-Seine
+    periode: '2025'
+    film: issy-la-tour-aux-figures
+  - nom: Comité Colbert
+    periode: 2018-2021
+  - nom: CCI Paris Île-de-France, avec ESCP, HEC, Ferrandi et ESIEE
+    periode: 2017-2019
+- titre: Chaînes et médias
+  clients:
+  - nom: CANAL+
+    periode: '2025'
+    film: envole-toi
+  - nom: France 3 et france.tv
+    periode: '2024'
+    film: sur-mes-deux-jambes
+  - nom: ARTE
+    periode: 2019, 2022
+    film: generations-guerre-dalgerie
+  - nom: France Culture
+    periode: '2018'
+    film: le-cloitre-et-la-prison
+  - nom: Great Big Story, CNN
+    periode: '2017'
+    film: le-moulin-jaune-de-slava
+  - nom: Radio Nova
+    periode: '2017'
+    film: madeleine-project
+- titre: Maisons et entreprises
+  clients:
+  - nom: Maison Cartier
+    periode: '2025'
+  - nom: Salomon
+    periode: 2022-2025
+    film: l-ame-frere
+  - nom: Audi France et Audi Talents
+    periode: 2017-2019
+    film: gabriel-yared
+  - nom: KissKissBankBank, HelloMerci et Lendopolis
+    periode: '2014'

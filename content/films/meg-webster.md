@@ -4,8 +4,10 @@ client: Bourse de Commerce – Pinault Collection
 annee: '2025'
 format: Entretien, 7 min
 rubrique: Art et culture
-ordre: 7
+ordre: 6
 visible: true
+selection: true
+accueil: 4
 realisation: Olivier Lambert
 vu: Site et réseaux sociaux de la Bourse de Commerce
 photos:

@@ -4,8 +4,9 @@ client: ''
 annee: '2016'
 format: Documentaire, 87 et 52 min
 rubrique: Histoires humaines
-ordre: 4
+ordre: 5
 visible: true
+selection: true
 realisation: Olivier Lambert et Thomas Salva
 video: https://www.youtube.com/watch?v=t8NHGiqnZXc
 vu: Festivals en Europe et en Amérique du Nord, VOD

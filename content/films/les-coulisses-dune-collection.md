@@ -4,12 +4,13 @@ client: Fondation Cartier pour l’art contemporain
 annee: '2017'
 format: Web-série documentaire, 5 × 3 à 7 min
 rubrique: Art et culture
-ordre: 5
+ordre: 9
 visible: true
-accueil: 4
+selection: true
 realisation: Olivier Lambert et Thomas Salva
 video: https://www.youtube.com/watch?v=wEwt3PKOgqE
 vu: Site et réseaux sociaux de la Fondation Cartier
+vignette: /images/films/les-coulisses-dune-collection/Capture-decran-2026-08-19-a-13.08.30.jpg
 photos:
 - image: /images/films/les-coulisses-dune-collection/Capture-decran-2026-08-19-a-12.20.29.jpg
 - image: /images/films/les-coulisses-dune-collection/Capture-decran-2026-08-19-a-13.08.30.jpg

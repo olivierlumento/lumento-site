@@ -11,6 +11,7 @@ content:
     fields:
       - { name: titre, label: Titre, type: string, required: true }
       - { name: visible, label: Afficher sur le site, type: boolean, default: true }
+      - { name: selection, label: Dans la sélection, type: boolean, description: "Coché : vignette sur la page Films. Décoché : simple ligne dans « Autres films »." }
       - { name: client, label: Client ou diffuseur, type: string, description: "Laisse vide pour une production indépendante." }
       - { name: annee, label: Année, type: string, required: true }
       - { name: format, label: Format, type: string, description: "Ex. Documentaire, 52 min" }
@@ -57,14 +58,8 @@ content:
     format: yaml
     fields:
       - { name: intro, label: Introduction, type: text }
-      - name: annees
-        label: Années
-        type: object
-        list: true
-        fields:
-          - { name: annee, label: Année, type: string }
-          - { name: principaux, label: Clients avec projets, type: object, list: true, fields: [{ name: nom, label: Client, type: string }, { name: projets, label: Projets, type: string, list: true }] }
-          - { name: autres, label: Autres clients (nom seul), type: string, list: true }
+      - { name: partenaires, label: Partenaires au long cours, type: object, list: true, fields: [{ name: nom, label: Client, type: string }, { name: periode, label: Période, type: string }, { name: texte, label: Texte, type: text }, { name: projets, label: Projets, type: text }, { name: film, label: Fiche film, type: string, description: "Fin de l’adresse de la fiche, ex. meg-webster" }] }
+      - { name: familles, label: Familles de clients, type: object, list: true, fields: [{ name: titre, label: Titre, type: string }, { name: clients, label: Clients, type: object, list: true, fields: [{ name: nom, label: Client, type: string }, { name: periode, label: Période, type: string }, { name: film, label: Fiche film, type: string, description: "Facultatif. Fin de l’adresse de la fiche." }] }] }
   - name: apropos
     label: À propos
     type: file

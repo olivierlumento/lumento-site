@@ -4,8 +4,9 @@ client: Salomon
 annee: '2022'
 format: Documentaire, 32 min
 rubrique: Documentaires de marque
-ordre: 4
+ordre: 26
 visible: true
+selection: false
 realisation: Olivier Lambert
 video: https://www.youtube.com/watch?v=tsnqkwOvZSw
 vu: Salomon TV (YouTube), octobre 2022

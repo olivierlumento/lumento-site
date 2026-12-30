@@ -11,8 +11,11 @@ description: "Les films de Lumento : expositions, portraits d’artistes, série
 <div class="grille">{% cartes r.films %}</div>
 </section>
 {% endfor %}
-<section class="fond" id="en-ligne"><div class="cadre bloc">
+<section class="fond" id="autres"><div class="cadre bloc">
 <h2>{{ enligne.titre }}</h2>
 <p class="chapeau">{{ enligne.intro }}</p>
-<div class="trois en-ligne">{% for g in enligne.groupes %}<div><h3>{{ g.titre }}</h3><ul>{% for f in g.films %}<li><a href="{{ f.lien }}">{{ f.titre }}</a><span class="gris">{{ f.client }}</span></li>{% endfor %}</ul></div>{% endfor %}</div>
+<div class="trois en-ligne">
+{% for g in collections.autres %}<div><h3>{{ g.titre }}</h3><ul>{% for f in g.films %}<li><a href="{{ f.url }}">{{ f.data.titre }}</a><span class="gris">{% if f.data.client %}{{ f.data.client }}, {% endif %}{{ f.data.annee }}</span></li>{% endfor %}</ul></div>{% endfor %}
+{% for g in enligne.groupes %}<div><h3>{{ g.titre }}</h3><ul>{% for f in g.films %}<li><a href="{{ f.lien }}">{{ f.titre }}</a><span class="gris">{{ f.client }}</span></li>{% endfor %}</ul></div>{% endfor %}
+</div>
 </div></section>

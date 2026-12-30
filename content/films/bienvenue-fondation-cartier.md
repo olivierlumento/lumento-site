@@ -4,8 +4,9 @@ client: Fondation Cartier pour l’art contemporain
 annee: '2025'
 format: Vidéo d’annonce, 30 s
 rubrique: Art et culture
-ordre: 12
+ordre: 22
 visible: true
+selection: false
 realisation: Olivier Lambert
 vu: Site et réseaux sociaux de la Fondation Cartier
 vertical: true

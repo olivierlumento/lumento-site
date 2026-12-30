@@ -6,6 +6,7 @@ format: Documentaire, 33 min
 rubrique: Documentaires de marque
 ordre: 3
 visible: true
+selection: true
 realisation: Julien Raison
 video: https://www.youtube.com/watch?v=q0fSP3JhG-Q
 vu: Salomon TV (YouTube), mars 2023

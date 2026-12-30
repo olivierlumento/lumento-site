@@ -6,6 +6,7 @@ format: Film manifeste, 1 min 30
 rubrique: Art et culture
 ordre: 8
 visible: true
+selection: true
 realisation: Justin Vicat-Blanc et Guillaume Carrel-Billiard
 vu: Réseaux sociaux et site de la Fondation Opale
 photos:

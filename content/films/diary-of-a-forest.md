@@ -4,8 +4,9 @@ client: Fondation Cartier, Triennale Milano
 annee: '2023'
 format: Film d’exposition, 14 min
 rubrique: Art et culture
-ordre: 16
+ordre: 25
 visible: true
+selection: false
 realisation: Olivier Lambert
 video: https://vimeo.com/837602488
 vu: Exposition « Siamo Foresta », Triennale Milano, 2023

@@ -4,12 +4,14 @@ client: France 3, france.tv
 annee: '2024'
 format: Documentaire, 77 et 52 min
 rubrique: Histoires humaines
-ordre: 2
+ordre: 1
 visible: true
-accueil: 6
+selection: true
+accueil: 5
 realisation: Olivier Lambert
 video: https://vimeo.com/680979095/4a4d27a804
 vu: France 3 Occitanie, case « La France en vrai », juin 2024, puis france.tv, festivals et VOD
+vignette: /images/films/sur-mes-deux-jambes/SurMesDeuxJambes_Still_014.jpg
 photos:
 - image: /images/films/sur-mes-deux-jambes/SurMesDeuxJambes_2.jpg
 - image: /images/films/sur-mes-deux-jambes/SurMesDeuxJambes_Still_02.jpg

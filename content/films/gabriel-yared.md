@@ -4,8 +4,9 @@ client: Audi Talents
 annee: '2017'
 format: Documentaire, 18 min
 rubrique: Art et culture
-ordre: 18
+ordre: 34
 visible: true
+selection: false
 realisation: Quentin Labail et Olivier Lambert
 video: https://www.youtube.com/watch?v=s60DeYKw0tA
 photos:

@@ -6,6 +6,7 @@ format: Documentaire, 53 min
 rubrique: Documentaires de marque
 ordre: 1
 visible: true
+selection: true
 realisation: Julien Raison
 video: https://www.youtube.com/watch?v=3ArLlplvZkc
 vu: Salomon TV (YouTube), janvier 2024

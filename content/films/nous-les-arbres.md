@@ -6,10 +6,12 @@ format: Web-série documentaire, 5 × 5 à 7 min
 rubrique: Art et culture
 ordre: 2
 visible: true
+selection: true
 accueil: 2
 realisation: Olivier Lambert
 video: https://www.youtube.com/watch?v=PD7_Fa_hipc
 vu: Site et réseaux sociaux de la Fondation Cartier
+vignette: /images/films/nous-les-arbres/Capture-decran-2026-08-19-a-11.55.50.jpg
 photos:
 - image: /images/films/nous-les-arbres/Capture-decran-2026-08-19-a-11.55.12.jpg
 - image: /images/films/nous-les-arbres/Capture-decran-2026-08-19-a-11.55.50.jpg

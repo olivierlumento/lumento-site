@@ -6,6 +6,7 @@ format: Documentaire d’exposition, 25 min
 rubrique: Art et culture
 ordre: 1
 visible: true
+selection: true
 accueil: 1
 realisation: Olivier Lambert
 video: https://vimeo.com/1163593032

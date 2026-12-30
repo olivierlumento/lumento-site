@@ -4,8 +4,9 @@ client: ARTE France
 annee: '2019'
 format: Série d’animation, 10 × 3 min
 rubrique: Histoires humaines
-ordre: 6
+ordre: 29
 visible: true
+selection: false
 realisation: Franck Courchamp et Clément Morin
 video: https://www.youtube.com/watch?v=stCxLxBMjYA
 photos:

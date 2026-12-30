@@ -4,8 +4,9 @@ client: Radio Nova
 annee: '2017'
 format: Web-série documentaire, 8 × 3 min
 rubrique: Histoires humaines
-ordre: 8
+ordre: 33
 visible: true
+selection: false
 realisation: Clara Beaudoux
 video: https://vimeo.com/243282381
 vu: Twitter, avec Radio Nova, novembre 2017

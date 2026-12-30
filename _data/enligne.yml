@@ -1,5 +1,5 @@
-titre: Entretiens, visites et coulisses
-intro: D’autres films courts, à voir en ligne chez ceux qui nous les ont confiés.
+titre: Autres films
+intro: Le reste de notre filmographie, et des films courts à voir en ligne chez ceux qui nous les ont confiés.
 groupes:
 - titre: Entretiens
   films:
@@ -24,22 +24,20 @@ groupes:
   - titre: Matthew Barney
     client: Fondation Cartier
     lien: https://www.youtube.com/watch?v=E_0DG0J5Ous
-- titre: Visites d’exposition
+- titre: Visites et coulisses
   films:
-  - titre: Bijoy Jain, Le souffle de l’architecte
+  - titre: 'Visite : Bijoy Jain, Le souffle de l’architecte'
     client: Fondation Cartier
     lien: https://www.youtube.com/watch?v=Pc6x_DY6jLI
-  - titre: alt+R, au Palais de Tokyo
+  - titre: 'Visite : alt+R, au Palais de Tokyo'
     client: Audi Talents
     lien: https://www.youtube.com/watch?v=pjpZJ4-fEHM
-- titre: Coulisses et montages
-  films:
-  - titre: Bijoy Jain, Le souffle de l’architecte
+  - titre: 'Coulisses : Bijoy Jain, Le souffle de l’architecte'
     client: Fondation Cartier
     lien: https://www.youtube.com/watch?v=nEifs3fLZF0
-  - titre: Roni Horn, Well and Truly
+  - titre: 'Coulisses : Roni Horn, Well and Truly'
     client: Bourse de Commerce
     lien: https://www.youtube.com/watch?v=O1Hal7IVE2g
-  - titre: Une seconde d’éternité
+  - titre: 'Coulisses : Une seconde d’éternité'
     client: Bourse de Commerce
     lien: https://www.youtube.com/watch?v=QwTeBoJhJKc

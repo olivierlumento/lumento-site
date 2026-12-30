@@ -4,8 +4,9 @@ client: Fondation Cartier pour l’art contemporain
 annee: '2024'
 format: Visite d’exposition, 1 min 30
 rubrique: Art et culture
-ordre: 4
+ordre: 7
 visible: true
+selection: true
 realisation: Olivier Lambert
 vu: Site et réseaux sociaux de la Fondation Cartier
 photos:

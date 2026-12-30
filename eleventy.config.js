@@ -49,7 +49,14 @@ export default function (cfg) {
   const visibles = (api) => tous(api).filter((f) => f.data.visible !== false).sort((a, b) => (a.data.ordre ?? 99) - (b.data.ordre ?? 99));
   cfg.addCollection("films", visibles);
   cfg.addCollection("accueil", (api) => visibles(api).filter((f) => f.data.accueil).sort((a, b) => a.data.accueil - b.data.accueil));
-  cfg.addCollection("rubriques", (api) => RUBRIQUES.map((nom) => ({ nom, films: visibles(api).filter((f) => f.data.rubrique === nom) })).filter((r) => r.films.length));
+  cfg.addCollection("rubriques", (api) => RUBRIQUES.map((nom) => ({ nom, films: visibles(api).filter((f) => f.data.rubrique === nom && f.data.selection) })).filter((r) => r.films.length));
+  // Films hors sélection : en liste, sous les vignettes de la page Films
+  cfg.addCollection("autres", (api) => {
+    const reste = visibles(api).filter((f) => !f.data.selection);
+    const art = (f) => f.data.rubrique === "Art et culture";
+    return [{ titre: "Expositions et artistes", films: reste.filter(art) }, { titre: "Documentaires et séries", films: reste.filter((f) => !art(f)) }].filter((g) => g.films.length);
+  });
+  cfg.addFilter("adresseFilm", (films, slug) => (films.find((f) => f.fileSlug === slug) || {}).url);
   // Anciennes adresses de lumento.fr : vers la fiche si elle est visible, sinon vers la liste des films
   cfg.addCollection("redirections", (api) => [
     ...tous(api).flatMap((f) => (f.data.anciennes_urls || []).map((de) => ({ de, vers: f.data.visible !== false ? f.data.page.url || f.url : "/films/" }))),
@@ -62,7 +69,7 @@ export default function (cfg) {
   cfg.addFilter("voisins", (films, url, rubrique) => {
     // Les films qui suivent dans la même rubrique, puis les autres
     const n = films.findIndex((f) => f.url === url);
-    const autres = [...films.slice(n + 1), ...films.slice(0, Math.max(n, 0))];
+    const autres = [...films.slice(n + 1), ...films.slice(0, Math.max(n, 0))].filter((f) => f.data.selection);
     return [...autres.filter((f) => f.data.rubrique === rubrique), ...autres.filter((f) => f.data.rubrique !== rubrique)].slice(0, 3);
   });
   cfg.addFilter("paragraphes", (s) => String(s || "").trim().split(/\n\s*\n/).map((p) => `<p>${esc(p)}</p>`).join("\n"));

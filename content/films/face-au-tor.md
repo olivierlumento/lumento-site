@@ -6,6 +6,7 @@ format: Documentaire, 29 min
 rubrique: Documentaires de marque
 ordre: 2
 visible: true
+selection: true
 realisation: Alexis Berg et Julien Raison
 video: https://www.youtube.com/watch?v=r6O5vI0cmAI
 vu: Salomon TV (YouTube), juin 2025

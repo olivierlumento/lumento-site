@@ -4,8 +4,9 @@ client: Fondation Cartier pour l’art contemporain
 annee: '2017'
 format: Films d’exposition, 6 films de 2 à 6 min
 rubrique: Art et culture
-ordre: 15
+ordre: 36
 visible: true
+selection: false
 realisation: Olivier Lambert et Thomas Salva
 video: https://www.youtube.com/watch?v=BWHjlKyj0II
 vu: Chaîne YouTube de la Fondation Cartier

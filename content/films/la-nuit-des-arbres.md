@@ -4,8 +4,9 @@ client: Fondation Cartier pour l’art contemporain
 annee: '2019'
 format: Captation, 2 h 26
 rubrique: Art et culture
-ordre: 17
+ordre: 27
 visible: true
+selection: false
 realisation: Olivier Lambert
 video: https://www.youtube.com/watch?v=xO5Jq5LGyBE
 vu: Site et réseaux sociaux de la Fondation Cartier

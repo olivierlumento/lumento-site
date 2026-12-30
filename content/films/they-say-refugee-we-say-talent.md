@@ -4,8 +4,9 @@ client: Action Emploi Réfugiés, UNHCR
 annee: '2016'
 format: Spot, 52 s
 rubrique: Histoires humaines
-ordre: 6
+ordre: 3
 visible: true
+selection: true
 realisation: Olivier Lambert et Thomas Salva
 vu: Page Facebook de l’UNHCR, juin 2016
 photos:

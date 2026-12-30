@@ -4,9 +4,9 @@ client: France 3 Pays de la Loire
 annee: '2024'
 format: Documentaire, 52 min
 rubrique: Art et culture
-ordre: 3
+ordre: 4
 visible: true
-accueil: 3
+selection: true
 realisation: Olivier Lambert
 video: https://vimeo.com/987163564
 vu: France 3 Pays de la Loire

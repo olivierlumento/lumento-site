@@ -4,8 +4,10 @@ client: Gagosian
 annee: '2021'
 format: Portrait d’artiste, 5 min
 rubrique: Art et culture
-ordre: 6
+ordre: 3
 visible: true
+selection: true
+accueil: 3
 realisation: Olivier Lambert
 video: https://www.youtube.com/watch?v=CXqkg7MNzKM
 vu: Site et réseaux sociaux de Gagosian

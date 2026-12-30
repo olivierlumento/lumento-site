@@ -4,9 +4,10 @@ client: arte.tv
 annee: '2022'
 format: Série documentaire, 4 × 20 min
 rubrique: Histoires humaines
-ordre: 1
+ordre: 2
 visible: true
-accueil: 5
+selection: true
+accueil: 6
 realisation: Olivier Lambert
 video: https://vimeo.com/679097667/8775de1d6d
 vu: arte.tv

@@ -4,11 +4,13 @@ client: Armée de l’Air et de l’Espace
 annee: '2025'
 format: Série documentaire, 3 × 10 min
 rubrique: Histoires humaines
-ordre: 3
+ordre: 4
 visible: true
+selection: true
 realisation: Cédric Corroy, avec Olivier Lambert comme showrunner
 video: https://www.youtube.com/watch?v=CnhJtQp8xFk
 vu: CANAL+, depuis le 8 mars 2025
+vignette: /images/films/envole-toi/envole-toi-03.jpg
 photos:
 - image: /images/films/envole-toi/envole-toi-01.jpg
 - image: /images/films/envole-toi/envole-toi-02.jpg

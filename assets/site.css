@@ -55,3 +55,4 @@ dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr
 .galerie+.credit{margin-top:32px}.page:has(+.serie){padding-bottom:0}.serie{padding-bottom:72px}.serie h2{margin-bottom:28px}.credit{padding-bottom:88px}
 .trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-bottom:28px}.trio img{aspect-ratio:3/2;object-fit:cover}.sans-haut{padding-top:0}
 @media (max-width:760px){.galerie figure{flex:1 1 100%;max-width:none}.trio a:nth-child(n+3){display:none}}
+.auteur{display:block}.credit h2{margin-bottom:28px}.credit .equipe li{align-items:flex-start}

@@ -38,7 +38,8 @@ content:
       - { name: titre, label: Titre, type: string }
       - { name: intro, label: Introduction, type: text }
       - { name: credit, label: Crédit, type: string }
-      - { name: series, label: Séries, type: object, list: true, description: "Une série sans photo reste masquée.", fields: [{ name: titre, label: Titre, type: string }, { name: photos, label: Photos, type: object, list: true, fields: [{ name: image, label: Image, type: image }, { name: legende, label: Légende, type: string }] }] }
+      - { name: series, label: Séries, type: object, list: true, description: "Une série sans photo reste masquée.", fields: [{ name: titre, label: Titre, type: string }, { name: photos, label: Photos, type: object, list: true, fields: [{ name: image, label: Image, type: image }, { name: legende, label: Légende, type: string }, { name: auteur, label: Photographe, type: string }] }] }
+      - { name: photographes, label: Photographes, type: object, list: true, description: "La liste s’affiche à partir de deux noms.", fields: [{ name: nom, label: Nom, type: string }, { name: site, label: Site, type: string }] }
       - { name: accueil, label: Trois photos pour l’accueil, type: image, list: true }
   - name: references
     label: Références

@@ -14,4 +14,9 @@ description: "Lumento photographie les expositions et les institutions culturell
 {% galerie s.photos %}
 </section>
 {% endif %}{% endfor %}
-<p class="cadre gris credit">{{ photographie.credit }}</p>
+{% if photographie.photographes.length > 1 %}
+<section class="cadre credit">
+<h2>Nos photographes</h2>
+<ul class="equipe">{% for p in photographie.photographes %}<li><strong>{{ p.nom }}</strong>{% if p.site %}<a class="lien" href="{{ p.site }}">{{ p.site | domaine }}</a>{% endif %}</li>{% endfor %}</ul>
+</section>
+{% else %}<p class="cadre gris credit">{{ photographie.credit }}</p>{% endif %}

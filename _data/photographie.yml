@@ -1,6 +1,9 @@
 titre: Photographie
 intro: 'Nous photographions aussi les expositions, les lieux et les personnes : portraits d’artistes, œuvres et accrochages, ateliers adultes et enfants, architecture, vernissages, forums, conventions et reportages.'
 credit: 'Photographies : Thomas Salva et Lumento'
+photographes:
+- nom: Thomas Salva
+  site: ''
 series:
 - titre: Portraits
   photos:
@@ -17,7 +20,7 @@ series:
   - image: /images/photographie/bernie-krause.jpg
     legende: Bernie Krause
   - image: /images/photographie/bouroullec.jpg
-    legende: Bouroullec, 2019
+    legende: Ronan Bouroullec, 2019
   - image: /images/photographie/yaseen-khan.jpg
     legende: Yaseen Khan, « Brèves de trottoirs »
 - titre: Œuvres et accrochages

@@ -33,7 +33,7 @@ async function galerie(photos) {
     if (!fs.existsSync(file)) return "";
     const { width, height } = (await Image(file, { widths: ["auto"], formats: ["jpeg"], dryRun: true })).jpeg[0];
     const r = (width / height).toFixed(3);
-    return `<figure style="--r:${r}">${await picture(p.image, p.legende || "Photographie de Lumento", `(max-width: 760px) 100vw, ${Math.round(r * 420)}px`)}${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`;
+    return `<figure style="--r:${r}">${await picture(p.image, p.legende || "Photographie de Lumento", `(max-width: 760px) 100vw, ${Math.round(r * 420)}px`)}${p.legende || p.auteur ? `<figcaption>${esc(p.legende)}${p.auteur ? `<span class="auteur">© ${esc(p.auteur)}</span>` : ""}</figcaption>` : ""}</figure>`;
   }));
   return `<div class="galerie">${figures.join("")}</div>`;
 }
@@ -57,6 +57,7 @@ export default function (cfg) {
   ]);
 
   cfg.addFilter("video", videoInfo);
+  cfg.addFilter("domaine", (u) => String(u || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""));
   cfg.addFilter("sansProtocoleTel", (t) => "+33" + String(t).replace(/\D/g, "").replace(/^0/, ""));
   cfg.addFilter("voisins", (films, url, rubrique) => {
     // Les films qui suivent dans la même rubrique, puis les autres

@@ -5,6 +5,7 @@ Tout se modifie dans **app.pagescms.org**, avec ton compte GitHub. Le site se me
 - **Ajouter un film :** Films, puis Ajouter. Il faut un titre, une année, une rubrique et au moins une photo.
 - **Afficher une fiche en attente :** ajoute ses photos, puis coche « Afficher sur le site ».
 - **Choisir les films de l’accueil :** champ « Place sur l’accueil », de 1 à 6.
+- **Ajouter des photos :** Photographie, puis la série (Portraits, Architecture, Ateliers…). Une série sans photo reste masquée.
 - **Ajouter une référence :** Références, puis l’année. Le nom seul va dans « Autres clients ».
 - **Changer l’équipe :** À propos.
 

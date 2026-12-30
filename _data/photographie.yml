@@ -1,0 +1,50 @@
+titre: Photographie
+intro: 'Nous photographions aussi les expositions, les lieux et les personnes : portraits d’artistes, œuvres et accrochages, ateliers adultes et enfants, architecture, vernissages, forums, conventions et reportages.'
+credit: 'Photographies : Thomas Salva et Lumento'
+series:
+- titre: Portraits
+  photos:
+  - image: /images/photographie/david-lynch.jpg
+    legende: David Lynch
+  - image: /images/photographie/issey-miyake.jpg
+    legende: Issey Miyake
+  - image: /images/photographie/agnes-varda.jpg
+    legende: Agnès Varda
+  - image: /images/photographie/john-cale-patti-smith.jpg
+    legende: John Cale et Patti Smith
+  - image: /images/photographie/joel-meyerowitz.jpg
+    legende: Joel Meyerowitz
+  - image: /images/photographie/bernie-krause.jpg
+    legende: Bernie Krause
+  - image: /images/photographie/bouroullec.jpg
+    legende: Bouroullec, 2019
+  - image: /images/photographie/yaseen-khan.jpg
+    legende: Yaseen Khan, « Brèves de trottoirs »
+- titre: Œuvres et accrochages
+  photos:
+  - image: /images/photographie/ron-mueck.jpg
+    legende: Ron Mueck
+  - image: /images/photographie/reserves-oeuvre.jpg
+    legende: Dans les réserves de la Collection, Fondation Cartier
+  - image: /images/photographie/reserves-emballage.jpg
+    legende: Une œuvre emballée avant son voyage, Fondation Cartier
+- titre: Architecture
+  photos: []
+- titre: Ateliers adultes et enfants
+  photos: []
+- titre: Vernissages, forums et conventions
+  photos: []
+- titre: Reportages
+  photos:
+  - image: /images/photographie/courses.jpg
+    legende: Aux courses
+  - image: /images/photographie/cannes-croisette.jpg
+    legende: Cannes
+  - image: /images/photographie/cannes-homme-au-journal.jpg
+    legende: Festival de Cannes, 2010
+  - image: /images/photographie/boots-hinton.jpg
+    legende: Boots Hinton, « Chasing Bonnie & Clyde »
+accueil:
+- /images/photographie/agnes-varda.jpg
+- /images/photographie/ron-mueck.jpg
+- /images/photographie/reserves-oeuvre.jpg

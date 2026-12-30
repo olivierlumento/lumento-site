@@ -2,7 +2,7 @@
 titre: Géométries Sud, les coulisses d’une exposition
 client: Fondation Cartier pour l’art contemporain
 annee: '2018'
-format: Série documentaire, 5 × 5 min
+format: Série documentaire, 5 × 5 à 7 min
 rubrique: Art et culture
 ordre: 15
 visible: true
@@ -35,4 +35,6 @@ anciennes_urls:
 - /projects/geometries-sud/
 ---
 
-De la Bolivie à Paris, en passant par le Paraguay, cette série documentaire en cinq épisodes dévoile les coulisses de l’élaboration de l’exposition « Géométries Sud, du Mexique à la Terre de Feu ».
+De la Bolivie au Paraguay jusqu’à Paris, cette série documentaire dévoile les coulisses de la préparation de l’exposition « Géométries Sud, du Mexique à la Terre de Feu » à la Fondation Cartier.
+
+À la rencontre des artistes et de leurs œuvres, cinq épisodes suivent la naissance d’une exposition, du terrain jusqu’aux salles parisiennes.

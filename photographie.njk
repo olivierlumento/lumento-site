@@ -1,0 +1,17 @@
+---
+layout: layouts/base.njk
+permalink: /photographie/
+titrePage: Photographie d’exposition, portraits et reportages | Lumento
+description: "Lumento photographie les expositions et les institutions culturelles : portraits d’artistes, œuvres, ateliers, architecture, vernissages, forums et reportages."
+---
+<section class="cadre page">
+<h1>{{ photographie.titre }}</h1>
+<p class="chapeau">{{ photographie.intro }}</p>
+</section>
+{% for s in photographie.series %}{% if s.photos and s.photos.length %}
+<section class="cadre serie">
+<h2>{{ s.titre }}</h2>
+{% galerie s.photos %}
+</section>
+{% endif %}{% endfor %}
+<p class="cadre gris credit">{{ photographie.credit }}</p>

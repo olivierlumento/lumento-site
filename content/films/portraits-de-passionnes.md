@@ -2,9 +2,9 @@
 titre: Portraits de passionnés
 client: Audi France
 annee: 2018–2019
-format: Série documentaire, 4 × 4 min
+format: Série documentaire, 4 × 3 à 4 min
 rubrique: Documentaires de marque
-ordre: 4
+ordre: 5
 visible: true
 realisation: Olivier Lambert
 video: https://www.youtube.com/watch?v=sxMdOC8TQbA
@@ -26,4 +26,6 @@ anciennes_urls:
 - /projects/merry-christtmas/
 ---
 
-Audi TT, Sport Quattro, RS2 ou 100 Coupé S ; les « portraits de passionnés » remontent le fil des légendes allemandes, à la rencontre des femmes et des hommes qu’elles ont marqués.
+Une Audi Sport quattro, une RS 2 de 1994, une 100 Coupé S de 1969 : des voitures de légende, et des propriétaires qui leur vouent une passion sans limite.
+
+La série part à la rencontre de ces collectionneurs, jusqu’au cœur des vignobles champenois, et raconte à travers leurs histoires ce qui lie un passionné à sa machine.

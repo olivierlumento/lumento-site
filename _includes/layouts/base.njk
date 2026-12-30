@@ -26,7 +26,7 @@
 <header class="cadre tete">
 <a class="logo" href="/">lumento</a>
 <nav aria-label="Menu principal">
-{%- for l in [["/films/","Films"],["/references/","Références"],["/a-propos/","À propos"]] %}
+{%- for l in [["/films/","Films"],["/photographie/","Photographie"],["/references/","Références"],["/a-propos/","À propos"]] %}
 <a href="{{ l[0] }}"{% if (page.url or "").startsWith(l[0]) %} aria-current="page"{% endif %}>{{ l[1] }}</a>
 {%- endfor %}
 <a href="#contact">Contact</a>

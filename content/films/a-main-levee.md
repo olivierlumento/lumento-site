@@ -53,8 +53,6 @@ credits:
   nom: Les Nouveaux Jours – Maël Mainguy, Morgane Carriou – et Lumento – Camille Dhont et Olivier Lambert – France Télévisions – France 3 Pays de la Loire – Olivier Brumelot – avec le soutien de la Fondation Cartier pour l’art contemporain
 ---
 
-L’art « contemporain » serait-il la meilleure école de la vie, le meilleur moyen d’apprendre et de transmettre ? Fabrice Hyber en est convaincu.
+L’art contemporain peut-il être la meilleure école de la vie ? Le plasticien Fabrice Hyber en est convaincu.
 
-De sa « Vallée » – son petit paradis naturel en Vendée – aux plus grands musées internationaux, le plasticien académicien invite enfants et adultes dans son univers pour découvrir le monde et en explorer toutes les possibilités : esthétiques, scientifiques, écologiques…
-
-L’artiste aux multiples visages chamboule ainsi le système éducatif et sème, à sa manière, de nouvelles graines.
+De sa « Vallée », un espace naturel en Vendée, jusqu’aux grands musées internationaux, il ouvre son univers aux enfants comme aux adultes pour explorer le monde sous un angle à la fois esthétique, scientifique et écologique. Un portrait qui bouscule l’idée que l’on se fait de l’école.

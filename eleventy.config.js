@@ -26,6 +26,18 @@ async function picture(src, alt = "", sizes = "100vw", eager = false) {
   return Image.generateHTML(meta, { alt: esc(alt), sizes, loading: eager ? "eager" : "lazy", decoding: "async", ...(eager ? { fetchpriority: "high" } : {}) });
 }
 
+// Rangées de photos : chaque image garde son format, les rangées s'ajustent en largeur
+async function galerie(photos) {
+  const figures = await Promise.all((photos || []).filter((p) => p.image).map(async (p) => {
+    const file = path.join(".", p.image.replace(/^\//, ""));
+    if (!fs.existsSync(file)) return "";
+    const { width, height } = (await Image(file, { widths: ["auto"], formats: ["jpeg"], dryRun: true })).jpeg[0];
+    const r = (width / height).toFixed(3);
+    return `<figure style="--r:${r}">${await picture(p.image, p.legende || "Photographie de Lumento", `(max-width: 760px) 100vw, ${Math.round(r * 420)}px`)}${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`;
+  }));
+  return `<div class="galerie">${figures.join("")}</div>`;
+}
+
 export default function (cfg) {
   cfg.addPlugin(HtmlBasePlugin);
   cfg.addDataExtension("yml,yaml", (c) => yaml.load(c));
@@ -61,6 +73,7 @@ export default function (cfg) {
   cfg.addFilter("absolu", (u, base) => (u && !/^https?:/.test(u) ? base.replace(/\/$/, "") + u : u));
   cfg.addShortcode("annee", () => String(new Date().getFullYear()));
   cfg.addAsyncShortcode("picture", picture);
+  cfg.addAsyncShortcode("galerie", galerie);
   cfg.addAsyncShortcode("cartes", async (films) => (await Promise.all(films.map(async (f) => `<a class="carte" href="${f.url}">
 ${await picture(f.data.vignette || f.data.photos?.[0]?.image, "", "(max-width: 760px) 100vw, 400px")}
 <span><span class="gris">${esc(f.data.client || "Production indépendante")}</span><span class="nom">${esc(f.data.titre)}</span><span class="gris">${esc(f.data.format)}, ${esc(f.data.annee)}</span></span>

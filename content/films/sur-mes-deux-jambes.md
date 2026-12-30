@@ -9,7 +9,7 @@ visible: true
 accueil: 6
 realisation: Olivier Lambert
 video: https://vimeo.com/680979095/4a4d27a804
-vu: France 3 Occitanie, france.tv, festivals et VOD
+vu: France 3 Occitanie, case « La France en vrai », juin 2024, puis france.tv, festivals et VOD
 photos:
 - image: /images/films/sur-mes-deux-jambes/SurMesDeuxJambes_2.jpg
 - image: /images/films/sur-mes-deux-jambes/SurMesDeuxJambes_Still_02.jpg
@@ -42,10 +42,9 @@ credits:
   nom: Jean-Philippe Gras – atelier chenapans
 - role: Co-production
   nom: Les Nouveaux Jours – Maël Mainguy, Morgane Carriou – et Lumento – Camille Dhont et Olivier Lambert – France Télévisions – France 3 Occitanie
-anciennes_urls:
-- /projects/sur-mes-deux-jambes-objectif-3000m/
+anciennes_urls: []
 ---
 
-Depuis son amputation en 1984, Jérôme porte un rêve fou : créer une prothèse de sport accessible – en coût et en usage – pour permettre à tous les amputés de membres inférieurs de se remettre facilement à l’activité physique. Jusqu’au jour où des élèves ingénieurs à Albi s’emparent de son idée, et imaginent un prototype…
+Amputé en 1984, Jérôme rêve d’une prothèse de sport accessible, en prix comme en usage, pour permettre aux amputés de reprendre une activité physique. Des élèves ingénieurs d’Albi s’emparent de son idée et imaginent un prototype.
 
-Une première version, Sur mes deux jambes : objectif 3000 m (32 min, 2022), commandée par Salomon, a été vue plus de 100 000 fois sur YouTube.
+Des premiers essais aux sentiers de montagne, le film suit cette aventure humaine et technique, portée par l’envie de remarcher librement.

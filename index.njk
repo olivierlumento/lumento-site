@@ -18,6 +18,12 @@ layout: layouts/base.njk
 </div>
 </section>
 <section class="cadre bloc">
+<h2>{{ photographie.titre }}</h2>
+<div class="trio">{% for i in photographie.accueil %}<a href="/photographie/">{% picture i, "", "(max-width: 760px) 100vw, 400px" %}</a>{% endfor %}</div>
+<p class="chapeau">{{ photographie.intro }}</p>
+<p><a class="lien" href="/photographie/">Voir les photographies</a></p>
+</section>
+<section class="cadre bloc sans-haut">
 <h2>Ils nous ont confié un film</h2>
 <div class="trois clients">{% for c in site.clients %}<ul>{% for n in c %}<li>{{ n }}</li>{% endfor %}</ul>{% endfor %}</div>
 <p><a class="lien" href="/references/">Voir les références, année par année</a></p>

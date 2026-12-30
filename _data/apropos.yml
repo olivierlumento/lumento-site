@@ -14,7 +14,7 @@ equipe:
   - { nom: Guillaume Carrel-Billiard, role: Chargé de production et vidéaste }
   - { nom: Justin Vicat-Blanc, role: Vidéaste et monteur }
 metiers_titre: Avec nous, film après film
-metiers_texte: Pour chaque film, nous réunissons des chefs opérateurs, ingénieurs du son, monteurs, étalonneurs, graphistes et motion designers indépendants.
+metiers_texte: Pour chaque film, nous réunissons des photographes, chefs opérateurs, ingénieurs du son, monteurs, étalonneurs, graphistes et motion designers indépendants.
 collaborateurs:
   - { metier: Graphisme, noms: Jean-Philippe Gras }
   - { metier: Motion design, noms: Mathieu Garcia }

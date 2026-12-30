@@ -4,7 +4,7 @@ client: France Culture
 annee: '2018'
 format: Documentaire interactif
 rubrique: Histoires humaines
-ordre: 6
+ordre: 7
 visible: true
 realisation: Falk Bretschneider, Julie Claustre, Isabelle Heullant-Donat et Élisabeth Lusset
 photos:

@@ -29,6 +29,17 @@ content:
       - { name: credits, label: Générique, type: object, list: true, fields: [{ name: role, label: Rôle, type: string }, { name: nom, label: Nom, type: string }] }
       - { name: anciennes_urls, label: Anciennes adresses (ne pas toucher), type: string, list: true }
       - { name: body, label: Texte, type: text }
+  - name: photographie
+    label: Photographie
+    type: file
+    path: _data/photographie.yml
+    format: yaml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: intro, label: Introduction, type: text }
+      - { name: credit, label: Crédit, type: string }
+      - { name: series, label: Séries, type: object, list: true, description: "Une série sans photo reste masquée.", fields: [{ name: titre, label: Titre, type: string }, { name: photos, label: Photos, type: object, list: true, fields: [{ name: image, label: Image, type: image }, { name: legende, label: Légende, type: string }] }] }
+      - { name: accueil, label: Trois photos pour l’accueil, type: image, list: true }
   - name: references
     label: Références
     type: file

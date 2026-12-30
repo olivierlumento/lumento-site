@@ -2,7 +2,7 @@
 titre: Les coulisses d’une collection
 client: Fondation Cartier pour l’art contemporain
 annee: '2017'
-format: Web-série documentaire, 5 × 5 min
+format: Web-série documentaire, 5 × 3 à 7 min
 rubrique: Art et culture
 ordre: 5
 visible: true
@@ -26,6 +26,6 @@ anciennes_urls:
 - /projects/les-coulisses-dune-collection/
 ---
 
-Depuis sa création en 1984, la Fondation Cartier pour l’art contemporain soutient les artistes en organisant des expositions et en commandant des œuvres uniques. Avec plus de 1 500 œuvres dans sa collection privée, la Fondation a souhaité la révéler dans une série de vidéos.
+Restauration, commande, voyages, prêts, retour : cinq épisodes pour plonger dans la vie cachée des œuvres de la Collection de la Fondation Cartier.
 
-Cette web-série documentaire propose un voyage spatio-temporel dans les instantanés de la vie de la Collection à travers cinq épisodes : « Le voyage d’une œuvre », « La commande d’une œuvre », « Les prêts de la collection », « La restauration » et « Le stockage ».
+On y découvre la commande née de la rencontre entre Bernie Krause et le studio United Visual Artists, ou le destin hors norme du Pot doré de Jean-Pierre Raynaud, de la Cité interdite au toit du Centre Pompidou.

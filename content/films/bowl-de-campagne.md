@@ -4,11 +4,11 @@ client: ''
 annee: '2019'
 format: Documentaire, 21 min
 rubrique: Histoires humaines
-ordre: 4
+ordre: 5
 visible: true
 realisation: Olivier Lambert
 video: https://vimeo.com/358332737
-vu: Une dizaine de festivals, en France et à l’étranger
+vu: Plus de 15 sélections en festivals
 photos:
 - image: /images/films/bowl-de-campagne/Bowl_de_Campagane_Photo_Jean_Board.jpg
 - image: /images/films/bowl-de-campagne/Bowl_de_Campagane_Photo_Chaulgnes_Aerien_Bowl.jpg
@@ -54,4 +54,6 @@ anciennes_urls:
 - /projects/bowl-de-campagne/
 ---
 
-Avec moins de 1500 habitants, Chaulgnes (58) est un banal village de la diagonale du vide. À la fin des années 90, l’arrivée du skateboard change la vie des habitants. Jusqu’à semer de génération en génération la fibre de la glisse et du punk.
+Chaulgnes, moins de 1 500 habitants, en plein cœur de la « diagonale du vide ». À la fin des années 90, l’arrivée du skateboard bouleverse la vie de ce village de la Nièvre. Depuis, la passion de la glisse et l’esprit punk s’y transmettent de génération en génération.
+
+Le portrait d’une communauté rurale inattendue, où une planche à roulettes a changé le destin de tout un village.

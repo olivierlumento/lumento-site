@@ -79,6 +79,7 @@ annees:
     projets:
     - Ouverture
   autres:
+  - Comité Colbert
   - Gagosian
   - Institut Curie
   - Fondation Daniel et Nina Carasso
@@ -90,6 +91,7 @@ annees:
     - Sarah Sze
     - Claudia Andujar, La Lutte Yanomami
   autres:
+  - Comité Colbert
   - Institut Curie
 - annee: '2019'
   principaux:
@@ -100,6 +102,9 @@ annees:
     projets:
     - Le chantier, avec Tadao Ando
   autres:
+  - Comité Colbert
+  - Audi Talents
+  - ESCP
   - Institut Curie
   - Les Talens Lyriques
   - CCI Paris Île-de-France
@@ -110,6 +115,7 @@ annees:
     - Géométries Sud
     - Junya Ishigami
   autres:
+  - Comité Colbert
   - Mémorial de la Shoah
   - CCI Paris Île-de-France
 - annee: '2017'
@@ -119,6 +125,7 @@ annees:
     - Malick Sidibé, Mali Twist
     - Autophoto
   autres:
+  - Great Big Story, CNN
   - Audi Talents
   - Amnesty International
   - Studio des Acacias
@@ -130,6 +137,7 @@ annees:
     projets:
     - Le Grand Orchestre des Animaux
   autres:
+  - Action Emploi Réfugiés, UNHCR
   - Mécénat Musical Société Générale
   - Fondation de France
 - annee: '2015'

@@ -1,0 +1,45 @@
+titre: Entretiens, visites et coulisses
+intro: D’autres films courts, à voir en ligne chez ceux qui nous les ont confiés.
+groupes:
+- titre: Entretiens
+  films:
+  - titre: Jeff Koons
+    client: Bourse de Commerce
+    lien: https://www.youtube.com/watch?v=KVI813DPjzE
+  - titre: Kimsooja
+    client: Bourse de Commerce
+    lien: https://www.youtube.com/watch?v=4g9LZ3hiCUE
+  - titre: Tadao Ando
+    client: Bourse de Commerce
+    lien: https://www.youtube.com/watch?v=v55Vl22LTKc
+  - titre: Tino Sehgal
+    client: Bourse de Commerce
+    lien: https://www.youtube.com/watch?v=owuRdH7BEhI
+  - titre: François Pinault
+    client: Bourse de Commerce
+    lien: https://www.youtube.com/watch?v=Do0yXlPzZJY
+  - titre: Emma Lavigne
+    client: Bourse de Commerce
+    lien: https://www.youtube.com/watch?v=_GgrbVYuCxo
+  - titre: Matthew Barney
+    client: Fondation Cartier
+    lien: https://www.youtube.com/watch?v=E_0DG0J5Ous
+- titre: Visites d’exposition
+  films:
+  - titre: Bijoy Jain, Le souffle de l’architecte
+    client: Fondation Cartier
+    lien: https://www.youtube.com/watch?v=Pc6x_DY6jLI
+  - titre: alt+R, au Palais de Tokyo
+    client: Audi Talents
+    lien: https://www.youtube.com/watch?v=pjpZJ4-fEHM
+- titre: Coulisses et montages
+  films:
+  - titre: Bijoy Jain, Le souffle de l’architecte
+    client: Fondation Cartier
+    lien: https://www.youtube.com/watch?v=nEifs3fLZF0
+  - titre: Roni Horn, Well and Truly
+    client: Bourse de Commerce
+    lien: https://www.youtube.com/watch?v=O1Hal7IVE2g
+  - titre: Une seconde d’éternité
+    client: Bourse de Commerce
+    lien: https://www.youtube.com/watch?v=QwTeBoJhJKc

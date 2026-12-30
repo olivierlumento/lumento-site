@@ -29,6 +29,15 @@ content:
       - { name: credits, label: Générique, type: object, list: true, fields: [{ name: role, label: Rôle, type: string }, { name: nom, label: Nom, type: string }] }
       - { name: anciennes_urls, label: Anciennes adresses (ne pas toucher), type: string, list: true }
       - { name: body, label: Texte, type: text }
+  - name: enligne
+    label: Films en ligne (liste)
+    type: file
+    path: _data/enligne.yml
+    format: yaml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: intro, label: Introduction, type: text }
+      - { name: groupes, label: Groupes, type: object, list: true, fields: [{ name: titre, label: Titre, type: string }, { name: films, label: Films, type: object, list: true, fields: [{ name: titre, label: Titre, type: string }, { name: client, label: Client, type: string }, { name: lien, label: Lien public, type: string }] }] }
   - name: photographie
     label: Photographie
     type: file

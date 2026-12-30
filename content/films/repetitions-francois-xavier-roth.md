@@ -7,7 +7,10 @@ rubrique: Art et culture
 ordre: 13
 visible: false
 realisation: Olivier Lambert et Thomas Salva
-photos: []
+photos:
+- image: /images/films/repetitions-francois-xavier-roth/repetitions-francois-xavier-roth-01.jpg
+- image: /images/films/repetitions-francois-xavier-roth/repetitions-francois-xavier-roth-02.jpg
+- image: /images/films/repetitions-francois-xavier-roth/repetitions-francois-xavier-roth-03.jpg
 credits:
 - role: Production
   nom: Lumento

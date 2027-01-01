@@ -21,7 +21,7 @@ layout: layouts/base.njk
 <section class="cadre recit">
 <div class="texte">{{ content | safe }}</div>
 <div class="notes">
-<div><h2>Réalisation</h2><p>{{ realisation }}</p></div>
+{% if realisation %}<div><h2>Réalisation</h2><p>{{ realisation }}</p></div>{% endif %}
 {% if vu %}<div><h2>Où il a été vu</h2><p>{{ vu }}</p></div>{% endif %}
 {% if regarder %}<div><h2>{% if vertical %}Voir le film{% else %}Voir le film en entier{% endif %}</h2><p class="liens">{% for r in regarder %}<a href="{{ r.lien }}">{{ r.plateforme }}</a>{% endfor %}</p></div>{% endif %}
 {% if presse %}<div><h2>Dans la presse</h2><p class="liens">{% for p in presse %}<a href="{{ p.lien }}" title="{{ p.titre }}">{{ p.source }}</a>{% endfor %}</p></div>{% endif %}

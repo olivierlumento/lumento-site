@@ -8,7 +8,6 @@ ordre: 1
 visible: true
 selection: true
 accueil: 1
-realisation: Lumento
 video: https://www.youtube.com/watch?v=XFRdgCAkQxU
 vu: Site et réseaux sociaux de la Fondation Cartier, à l’occasion de l’exposition du 22 octobre 2026 au 28 février 2027
 photos:
@@ -77,12 +76,14 @@ etude:
   depart: >-
     Une exposition, un artiste ghanéen, neuf artistes et collectifs invités : dix voix à faire entendre au public, avant, pendant et après la visite.
   reponse: >-
-    Pour chaque artiste, un portrait de cinq à dix minutes et un film vertical d’une minute. S’y ajoutent les centres d’art de Tamale, une invitation d’Ibrahim Mahama et la parole des visiteurs. Tournages à Londres, à Chelles et à la Fondation, de février à novembre 2026.
+    Pour chaque artiste, un portrait de cinq à dix minutes et un film vertical d’une minute. S’y ajoutent les centres d’art de Tamale, une invitation d’Ibrahim Mahama et la parole des visiteurs. Nous tournons à Londres, à Chelles et à la Fondation, et nous montons les images filmées au Ghana par OBL, un studio local.
   resultat: >-
     Seize films en ligne début janvier 2027 sur la chaîne YouTube de la Fondation Cartier. Un nouveau chapitre d’une collaboration commencée en 2012.
 credits:
-- role: Production
+- role: Production et post-production
   nom: Lumento
+- role: Images tournées au Ghana
+  nom: OBL, studio ghanéen
 ---
 
 Pour son exposition à la Fondation Cartier, l’artiste ghanéen Ibrahim Mahama a réuni autour de lui neuf artistes et collectifs. Cette série leur donne la parole : chacun raconte son travail, son histoire, et ce que ce titre, « Le Temps des récoltes », évoque pour lui.

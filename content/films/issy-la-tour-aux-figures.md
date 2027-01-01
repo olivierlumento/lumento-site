@@ -24,8 +24,8 @@ photos:
   legende: Vue aérienne de la Tour aux figures de Jean Dubuffet à Issy-les-Moulineaux
 - image: /images/films/issy-la-tour-aux-figures/IssyTourFigures_Screenshot_012.jpg
   legende: Interview de Sophie Webel et Armande Ponge, anciennes directrices de la Fondation Dubuffet
-- image: /images/films/issy-la-tour-aux-figures/IssyTourFigures_Screenshot_07.jpg
-  legende: Interview de Jack Lang, ancien ministre de la culture
+- image: /images/films/issy-la-tour-aux-figures/IssyTourFigures_Screenshot_08.jpg
+  legende: Interview de Richard Dhoedt, plasticien et collaborateur de Jean Dubuffet
 presse:
 - source: Franceinfo.fr
   titre: Entrez dans la Tour aux Figures de Jean Dubuffet

@@ -4,7 +4,7 @@ client: Fondation Opale
 annee: '2026'
 format: Visite d’exposition, 1 min 30
 rubrique: Art et culture
-ordre: 21
+ordre: 22
 visible: true
 selection: false
 realisation: Justin Vicat-Blanc et Guillaume Carrel-Billiard

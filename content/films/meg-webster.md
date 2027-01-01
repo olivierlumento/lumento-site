@@ -2,13 +2,14 @@
 titre: Meg Webster
 client: Bourse de Commerce – Pinault Collection
 annee: '2025'
-format: Entretien, 7 min
+format: Entretien, 6 min
 rubrique: Art et culture
-ordre: 6
+ordre: 7
 visible: true
 selection: true
-accueil: 4
+accueil: 2
 realisation: Olivier Lambert
+video: https://www.youtube.com/watch?v=uabfCozrq7M
 vu: Site et réseaux sociaux de la Bourse de Commerce
 photos:
 - image: /images/films/meg-webster/meg-webster-01.jpg

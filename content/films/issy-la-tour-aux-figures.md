@@ -4,7 +4,7 @@ client: Fondation Dubuffet, Département des Hauts-de-Seine
 annee: '2025'
 format: Documentaire d’exposition, 25 min
 rubrique: Art et culture
-ordre: 1
+ordre: 2
 visible: true
 selection: true
 accueil: 1

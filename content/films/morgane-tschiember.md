@@ -4,7 +4,7 @@ client: Fondation groupe EDF
 annee: '2025'
 format: Portrait d’artiste, 1 min 30
 rubrique: Art et culture
-ordre: 23
+ordre: 24
 visible: true
 selection: false
 realisation: Olivier Lambert

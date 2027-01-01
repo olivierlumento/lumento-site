@@ -4,7 +4,7 @@ client: Fondation Cartier pour l’art contemporain
 annee: 2025-2026
 format: Suivi de chantier, formats de 30 s
 rubrique: Art et culture
-ordre: 5
+ordre: 6
 visible: true
 selection: true
 realisation: Olivier Lambert

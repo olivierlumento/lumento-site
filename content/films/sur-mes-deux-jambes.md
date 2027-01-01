@@ -7,7 +7,7 @@ rubrique: Histoires humaines
 ordre: 1
 visible: true
 selection: true
-accueil: 5
+accueil: 1
 realisation: Olivier Lambert
 video: https://vimeo.com/680979095/4a4d27a804
 vu: France 3 Occitanie, case « La France en vrai », juin 2024, puis france.tv, festivals et VOD

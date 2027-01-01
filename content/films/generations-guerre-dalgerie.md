@@ -7,7 +7,7 @@ rubrique: Histoires humaines
 ordre: 2
 visible: true
 selection: true
-accueil: 6
+accueil: 1
 realisation: Olivier Lambert
 video: https://vimeo.com/679097667/8775de1d6d
 vu: arte.tv

@@ -4,7 +4,7 @@ client: Fondation Cartier pour l’art contemporain
 annee: '2018'
 format: Série documentaire, 5 × 5 à 7 min
 rubrique: Art et culture
-ordre: 31
+ordre: 32
 visible: true
 selection: false
 realisation: Olivier Lambert et Simon Depardon

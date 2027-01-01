@@ -48,7 +48,7 @@ export default function (cfg) {
   const tous = (api) => api.getFilteredByGlob("content/films/*.md");
   const visibles = (api) => tous(api).filter((f) => f.data.visible !== false).sort((a, b) => (a.data.ordre ?? 99) - (b.data.ordre ?? 99));
   cfg.addCollection("films", visibles);
-  cfg.addCollection("accueil", (api) => visibles(api).filter((f) => f.data.accueil).sort((a, b) => a.data.accueil - b.data.accueil));
+  cfg.addCollection("accueil", (api) => visibles(api).filter((f) => f.data.accueil).sort((a, b) => Number(b.data.annee) - Number(a.data.annee) || a.data.accueil - b.data.accueil));
   cfg.addCollection("rubriques", (api) => RUBRIQUES.map((nom) => ({ nom, films: visibles(api).filter((f) => f.data.rubrique === nom && f.data.selection) })).filter((r) => r.films.length));
   // Films hors sélection : en liste, sous les vignettes de la page Films
   cfg.addCollection("autres", (api) => {

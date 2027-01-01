@@ -4,7 +4,7 @@ client: Fondation Cartier pour l’art contemporain
 annee: '2026'
 format: Interviews de visiteurs, 1 min
 rubrique: Art et culture
-ordre: 20
+ordre: 21
 visible: true
 selection: false
 realisation: Olivier Lambert

@@ -20,7 +20,7 @@ h3{font-size:23px;line-height:1.3}
 .tete{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 32px;padding-block:20px}
 .logo{font-size:26px;font-weight:700;letter-spacing:-.03em;padding:8px 0}
 nav{display:flex;flex-wrap:wrap;column-gap:28px;font-size:16px}nav a{padding:10px 0}nav a[aria-current]{color:var(--rouge);text-decoration:underline;text-underline-offset:6px}
-.ouverture img{height:clamp(300px,46vw,640px);object-fit:cover;object-position:40% 40%}
+.ouverture img{height:clamp(300px,46vw,640px);object-fit:cover;object-position:50% 88%}
 .intro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px 72px;padding-block:56px 88px}
 .intro div{max-width:520px;padding-top:8px;font-size:19px;display:grid;gap:20px;align-content:start}
 .films-accueil{padding-bottom:96px}.films-accueil h2,.rubrique h2{margin-bottom:32px}.films-accueil>p,.bloc>p:last-child{margin-top:40px}
@@ -42,7 +42,7 @@ nav{display:flex;flex-wrap:wrap;column-gap:28px;font-size:16px}nav a{padding:10p
 .texte.petit,.texte.petit p{font-size:17px;line-height:1.55;letter-spacing:0}.texte.petit h2{font-size:21px;margin-top:16px}.texte.petit h2+p{margin-top:-12px}
 .notes{flex:1 1 280px;display:grid;gap:24px;align-content:start}.notes h2{font-size:17px;font-weight:700;letter-spacing:0;margin-bottom:4px}
 .liens{display:flex;flex-direction:column;align-items:flex-start}.liens a{padding:7px 0;text-decoration:underline;text-underline-offset:4px}
-.images{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;padding-bottom:88px}.images img{aspect-ratio:16/9;object-fit:cover}figcaption{padding-top:8px;font-size:15px;color:var(--gris)}
+.fond+.images{padding-top:72px}.images{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;padding-bottom:88px}.images img{aspect-ratio:16/9;object-fit:cover}figcaption{padding-top:8px;font-size:15px;color:var(--gris)}
 .generique{display:flex;flex-wrap:wrap;gap:32px 96px;padding-block:72px}.generique>h2{flex:1 1 200px}.generique>div{flex:999 1 560px;min-width:0}.generique h3{font-size:17px;font-weight:700;margin:32px 0 8px}
 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px 40px}dt{font-size:15px;color:var(--gris)}
 .metiers{margin-top:40px}

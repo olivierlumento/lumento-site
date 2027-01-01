@@ -4,7 +4,7 @@ client: Fondation Opale
 annee: '2025'
 format: Film manifeste, 1 min 30
 rubrique: Art et culture
-ordre: 8
+ordre: 9
 visible: true
 selection: true
 realisation: Justin Vicat-Blanc et Guillaume Carrel-Billiard

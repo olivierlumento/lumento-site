@@ -17,7 +17,7 @@ content:
       - { name: format, label: Format, type: string, description: "Ex. Documentaire, 52 min" }
       - { name: rubrique, label: Rubrique, type: select, required: true, options: { values: [Art et culture, Histoires humaines, Documentaires de marque] } }
       - { name: ordre, label: Ordre dans la rubrique, type: number, description: "Le plus petit numéro passe en premier." }
-      - { name: accueil, label: Place sur l’accueil, type: number, description: "1 à 6. Vide : le film n’est pas sur l’accueil." }
+      - { name: accueil, label: Sur l’accueil, type: number, description: "Mets un numéro pour afficher le film sur l’accueil (six films au plus). Ils se rangent seuls, du plus récent au plus ancien ; le numéro départage deux films de la même année. Vide : le film n’y est pas." }
       - { name: realisation, label: Réalisation, type: string }
       - { name: video, label: Lien de la vidéo, type: string, description: "Vimeo ou YouTube. Attention, ce lien devient public." }
       - { name: vu, label: Où il a été vu, type: string }
@@ -25,6 +25,7 @@ content:
       - { name: vignette, label: Vignette, type: image, description: "Facultatif. Image 16/9 pour les listes de films, sinon la première photo." }
       - { name: photos, label: Photos, type: object, list: true, description: "La première sert d’image principale.", fields: [{ name: image, label: Image, type: image }, { name: legende, label: Légende, type: string }] }
       - { name: regarder, label: Voir le film en entier, type: object, list: true, fields: [{ name: plateforme, label: Plateforme, type: string }, { name: lien, label: Lien, type: string }] }
+      - { name: serie, label: Films de la série, type: object, list: true, description: "Pour un projet en plusieurs vidéos : une liste de liens publics, par groupe.", fields: [{ name: titre, label: Titre du groupe, type: string }, { name: films, label: Films, type: object, list: true, fields: [{ name: titre, label: Titre, type: string }, { name: duree, label: Durée, type: string }, { name: lien, label: Lien public, type: string }] }] }
       - { name: presse, label: Presse, type: object, list: true, fields: [{ name: source, label: Média, type: string }, { name: titre, label: Titre de l’article, type: string }, { name: lien, label: Lien, type: string }] }
       - { name: prix, label: Prix, type: string, list: true }
       - { name: credits, label: Générique, type: object, list: true, fields: [{ name: role, label: Rôle, type: string }, { name: nom, label: Nom, type: string }] }

@@ -27,6 +27,12 @@ layout: layouts/base.njk
 {% if presse %}<div><h2>Dans la presse</h2><p class="liens">{% for p in presse %}<a href="{{ p.lien }}" title="{{ p.titre }}">{{ p.source }}</a>{% endfor %}</p></div>{% endif %}
 </div>
 </section>
+{% if serie %}
+<section class="fond"><div class="cadre bloc">
+<h2>Les films de la série</h2>
+<div class="trois en-ligne">{% for g in serie %}<div><h3>{{ g.titre }}</h3><ul>{% for f in g.films %}<li><a href="{{ f.lien }}">{{ f.titre }}</a><span class="gris">{{ f.duree }}</span></li>{% endfor %}</ul></div>{% endfor %}</div>
+</div></section>
+{% endif %}
 {% if photos.length > 1 and not vertical %}
 <section class="cadre images" aria-label="Images du film">
 {%- for p in photos %}{% if not loop.first %}

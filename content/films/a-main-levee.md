@@ -34,6 +34,13 @@ presse:
   lien: https://lessablesdolonne.maville.com/actu/actudet_-mareuil-sur-lay-dissais.-les-eleves-de-l-ecole-sainte-marie-sur-france-3-_dep-6474299_actu.Htm
 prix:
 - Mention honorable – Power24 International Film Festival 2025, Durban (Afrique du Sud)
+etude:
+  depart: >-
+    Fabrice Hyber sème une forêt en Vendée et transforme les salles de la Fondation Cartier en salles de classe. Olivier Lambert le suit dès 2022, avec le soutien de la Fondation.
+  reponse: >-
+    Dix-huit mois aux côtés de l’artiste et des élèves, 150 heures de rushes. Puis une coproduction avec Les Nouveaux Jours et France 3 Pays de la Loire, avec la participation du CNC.
+  resultat: >-
+    Un film de 52 minutes, diffusé sur France 3 Pays de la Loire et france.tv le 17 octobre 2024, puis rediffusé en novembre. Il a été projeté au musée d’art moderne et contemporain des Sables-d’Olonne et a reçu une mention honorable à Durban en 2025.
 credits:
 - role: Écriture et réalisation
   nom: Olivier Lambert

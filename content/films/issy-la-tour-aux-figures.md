@@ -36,6 +36,13 @@ presse:
 - source: Issy.com
   titre: 'Exposition sur Jean Dubuffet et la Tour aux figures : tout un programme !'
   lien: https://www.issy.com/actualites/exposition-sur-jean-dubuffet-et-la-tour-aux-figures-tout-un-programme
+etude:
+  depart: >-
+    En 2025, la Tour aux figures a son adresse sur l’Île Saint-Germain depuis quarante ans. Le Musée Français de la Carte à Jouer et la Fondation Dubuffet lui consacrent une exposition, et un film doit en clore le parcours.
+  reponse: >-
+    Dix témoins, de l’architecte en chef des Monuments historiques au plasticien qui a participé à la construction de la Tour puis à sa restauration. Des archives, des prises de vue dans l’œuvre et par drone. Six mois entre les premières pages du projet et l’ouverture de l’exposition.
+  resultat: >-
+    Un documentaire de 25 minutes, présenté pendant près de sept mois dans l’exposition. La Fondation Dubuffet nous a ensuite confié un film sur son exposition « Pulsions », en 2026.
 credits:
 - role: Avec
   nom: Richard Dhoedt, Olivier Donat, Pierre-Antoine Gatier, Jack Lang, Déborah Lehot-Couette, Claude Mollard, Armande Ponge-de-Trentinian, André Santini, Georges Siffredi, Sophie Webel

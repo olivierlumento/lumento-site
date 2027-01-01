@@ -63,6 +63,7 @@ export default function (cfg) {
     ...yaml.load(fs.readFileSync("_data/redirections.yml", "utf8")),
   ]);
 
+  cfg.addFilter("enCours", (a) => Boolean(a && a.titre && (!a.fin || new Date(`${a.fin}T23:59:59`) >= new Date())));
   cfg.addFilter("video", videoInfo);
   cfg.addFilter("domaine", (u) => String(u || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""));
   cfg.addFilter("sansProtocoleTel", (t) => "+33" + String(t).replace(/\D/g, "").replace(/^0/, ""));

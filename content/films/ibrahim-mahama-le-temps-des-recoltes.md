@@ -73,6 +73,13 @@ serie:
   - titre: 'La parole aux visiteurs : Léa'
     duree: 1 min 30
     lien: https://www.youtube.com/shorts/9y8ZuNMWW3k
+etude:
+  depart: >-
+    Une exposition, un artiste ghanéen, neuf artistes et collectifs invités : dix voix à faire entendre au public, avant, pendant et après la visite.
+  reponse: >-
+    Pour chaque artiste, un portrait de cinq à dix minutes et un film vertical d’une minute. S’y ajoutent les centres d’art de Tamale, une invitation d’Ibrahim Mahama et la parole des visiteurs. Tournages à Londres, à Chelles et à la Fondation, de février à novembre 2026.
+  resultat: >-
+    Seize films en ligne début janvier 2027 sur la chaîne YouTube de la Fondation Cartier. Un nouveau chapitre d’une collaboration commencée en 2012.
 credits:
 - role: Production
   nom: Lumento

@@ -27,6 +27,12 @@ layout: layouts/base.njk
 {% if presse %}<div><h2>Dans la presse</h2><p class="liens">{% for p in presse %}<a href="{{ p.lien }}" title="{{ p.titre }}">{{ p.source }}</a>{% endfor %}</p></div>{% endif %}
 </div>
 </section>
+{% if etude %}
+<section class="cadre etude">
+<h2>De l’idée au film</h2>
+<div class="trois"><div><h3>Le point de départ</h3><p>{{ etude.depart }}</p></div><div><h3>Notre réponse</h3><p>{{ etude.reponse }}</p></div><div><h3>Le résultat</h3><p>{{ etude.resultat }}</p></div></div>
+</section>
+{% endif %}
 {% if serie %}
 <section class="fond"><div class="cadre bloc">
 <h2>Les films de la série</h2>

@@ -25,6 +25,7 @@ content:
       - { name: vignette, label: Vignette, type: image, description: "Facultatif. Image 16/9 pour les listes de films, sinon la première photo." }
       - { name: photos, label: Photos, type: object, list: true, description: "La première sert d’image principale.", fields: [{ name: image, label: Image, type: image }, { name: legende, label: Légende, type: string }] }
       - { name: regarder, label: Voir le film en entier, type: object, list: true, fields: [{ name: plateforme, label: Plateforme, type: string }, { name: lien, label: Lien, type: string }] }
+      - { name: etude, label: De l’idée au film, type: object, description: "Facultatif. Trois textes courts, deux ou trois phrases chacun.", fields: [{ name: depart, label: Le point de départ, type: text }, { name: reponse, label: Notre réponse, type: text }, { name: resultat, label: Le résultat, type: text }] }
       - { name: serie, label: Films de la série, type: object, list: true, description: "Pour un projet en plusieurs vidéos : une liste de liens publics, par groupe.", fields: [{ name: titre, label: Titre du groupe, type: string }, { name: films, label: Films, type: object, list: true, fields: [{ name: titre, label: Titre, type: string }, { name: duree, label: Durée, type: string }, { name: lien, label: Lien public, type: string }] }] }
       - { name: presse, label: Presse, type: object, list: true, fields: [{ name: source, label: Média, type: string }, { name: titre, label: Titre de l’article, type: string }, { name: lien, label: Lien, type: string }] }
       - { name: prix, label: Prix, type: string, list: true }
@@ -52,6 +53,16 @@ content:
       - { name: series, label: Séries, type: object, list: true, description: "Une série sans photo reste masquée.", fields: [{ name: titre, label: Titre, type: string }, { name: photos, label: Photos, type: object, list: true, fields: [{ name: image, label: Image, type: image }, { name: legende, label: Légende, type: string }, { name: auteur, label: Photographe, type: string }] }] }
       - { name: photographes, label: Photographes, type: object, list: true, description: "La liste s’affiche à partir de deux noms.", fields: [{ name: nom, label: Nom, type: string }, { name: site, label: Site, type: string }] }
       - { name: accueil, label: Trois photos pour l’accueil, type: image, list: true }
+  - name: actualite
+    label: À voir en ce moment (accueil)
+    type: file
+    path: _data/actualite.yml
+    format: yaml
+    fields:
+      - { name: titre, label: Titre, type: string, description: "Vide : la ligne n’apparaît pas." }
+      - { name: lieu, label: Lieu et dates, type: string }
+      - { name: lien, label: Lien, type: string, description: "Ex. /films/ibrahim-mahama-le-temps-des-recoltes/" }
+      - { name: fin, label: Dernier jour, type: string, description: "Format 2027-02-28. La ligne disparaît seule après ce jour." }
   - name: references
     label: Références
     type: file

@@ -6,6 +6,7 @@ layout: layouts/base.njk
 <h1>{{ site.accroche }}</h1>
 <div><p>{{ site.presentation }}</p><p><a class="lien rouge" href="#contact">Parler d’un projet</a></p></div>
 </section>
+{% if actualite | enCours %}<section class="cadre actualite" data-fin="{{ actualite.fin }}"><p><strong>À voir en ce moment</strong><a class="lien" href="{{ actualite.lien }}">{{ actualite.titre }}</a><span class="gris">{{ actualite.lieu }}</span></p></section>{% endif %}
 <section class="cadre films-accueil">
 <h2>Films choisis</h2>
 <div class="grille">{% cartes collections.accueil %}</div>
@@ -25,6 +26,6 @@ layout: layouts/base.njk
 </section>
 <section class="cadre bloc sans-haut">
 <h2>Ils nous ont confié un film</h2>
-<div class="trois clients">{% for c in site.clients %}<ul>{% for n in c %}<li>{{ n }}</li>{% endfor %}</ul>{% endfor %}</div>
+<div class="trois clients">{% for c in site.clients %}<ul>{% for n in c %}{% set m = n.split(" | ") %}<li>{{ m[0] }}{% if m[1] %} <span class="gris">{{ m[1] }}</span>{% endif %}</li>{% endfor %}</ul>{% endfor %}</div>
 <p><a class="lien" href="/references/">Voir toutes les références</a></p>
 </section>

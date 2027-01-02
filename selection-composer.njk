@@ -1,0 +1,46 @@
+---
+layout: layouts/base.njk
+permalink: /selection/composer/
+titrePage: Composer une sélection | Lumento
+description: "Page de travail de Lumento."
+horsIndex: true
+eleventyExcludeFromCollections: true
+---
+<link rel="stylesheet" href="/assets/selection.css">
+<section class="cadre sel-tete"><h1>Composer une sélection</h1></section>
+<div class="cadre comp">
+<div>
+<h2>La sélection</h2>
+<label>Pour qui<input id="client" placeholder="Ex. la Fondation de France" autocomplete="off"></label>
+<label>Mot d’introduction<textarea id="mot"></textarea></label>
+<ul id="choisis"></ul>
+<p id="aucun" class="gris">Aucun film choisi.</p>
+<div class="boutons"><button id="copier" class="fort" type="button">Copier le lien</button><button id="apercu" type="button">Voir la page</button><button id="vider" type="button">Nouvelle sélection</button></div>
+<p class="gris">Le lien contient toute la sélection : gardez-le pour la modifier plus tard. Toute personne qui le reçoit peut voir les films, y compris les vidéos non répertoriées.</p>
+</div>
+<div>
+<h2>Ajouter des films</h2>
+<label>Chercher dans les films du site<input id="chercher" type="search" autocomplete="off"></label>
+<ul id="catalogue"></ul>
+<details><summary>Ajouter une autre vidéo</summary>
+<form id="ajout">
+<label>Lien YouTube, Vimeo ou Instagram<input id="a-lien" required autocomplete="off"></label>
+<label>Titre<input id="a-titre" required autocomplete="off"></label>
+<label>Client<input id="a-client" autocomplete="off"></label>
+<label>Année<input id="a-annee" inputmode="numeric" autocomplete="off"></label>
+<label>Audience affichée<input id="a-vues" autocomplete="off"></label>
+<label>Lien Instagram du même film, s’il est lu depuis YouTube ou Vimeo<input id="a-instagram" autocomplete="off"></label>
+<p id="a-erreur" class="rouge" role="alert"></p>
+<div><button>Ajouter cette vidéo</button></div>
+</form></details>
+<details><summary>Modifier une sélection déjà envoyée</summary>
+<form id="reprendre">
+<label>Lien de la sélection<input id="r-lien" required autocomplete="off"></label>
+<p id="r-erreur" class="rouge" role="alert"></p>
+<div><button>Reprendre</button></div>
+</form></details>
+</div>
+</div>
+<div id="avis" class="sel-avis" role="status" hidden><span></span><button type="button">Annuler</button></div>
+{% catalogue collections.films, enligne %}
+<script src="/assets/selection.js"></script>

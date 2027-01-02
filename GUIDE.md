@@ -12,5 +12,6 @@ Tout se modifie dans **app.pagescms.org**, avec ton compte GitHub. Le site se me
 - **Ajouter une référence :** Références, puis la famille de clients (nom et période).
 - **Mettre un film en avant :** coche « Dans la sélection » dans sa fiche, puis règle « Ordre dans la rubrique ».
 - **Changer l’équipe :** À propos.
+- **Envoyer une sélection à un client :** ouvre lumento.fr/selection/composer/, choisis les films, puis « Copier le lien ». Pour afficher l’audience d’un film à chaque fois, remplis le champ « Audience » de sa fiche.
 
 Le dépôt est public : ne mets jamais de lien Vimeo privé, de mot de passe ou de projet confidentiel.

@@ -87,6 +87,19 @@ export default function (cfg) {
 ${await picture(f.data.vignette || f.data.photos?.[0]?.image, "", "(max-width: 760px) 100vw, 400px")}
 <span><span class="gris">${esc(f.data.client || "Production indépendante")}</span><span class="nom">${esc(f.data.titre)}</span><span class="gris">${esc(f.data.format)}, ${esc(f.data.annee)}</span></span>
 </a>`))).join("\n"));
+  // Films proposés dans /selection/composer/ : ceux qui ont une vidéo YouTube, Vimeo ou Instagram
+  cfg.addAsyncShortcode("catalogue", async (films, enligne) => {
+    const insta = (d) => [d.video, ...(d.regarder || []).map((r) => r.lien)].find((l) => /instagram\.com\//.test(l || "")) || "";
+    const duSite = await Promise.all([...films].sort((a, b) => Number(b.data.annee) - Number(a.data.annee)).map(async (f) => {
+      const d = f.data, src = d.vertical ? d.photos?.[0]?.image : d.vignette || d.photos?.[0]?.image, lien = d.video || insta(d);
+      if (!lien) return null;
+      const file = src ? path.join(".", src.replace(/^\//, "")) : "";
+      const image = file && fs.existsSync(file) ? (await Image(file, { widths: [960], formats: ["webp"], outputDir: "./_site/img/", urlPath: "/img/", sharpWebpOptions: { quality: 78 } })).webp[0].url.slice(1) : "";
+      return { cle: f.fileSlug, titre: d.titre, client: d.client || "", annee: String(d.annee), lien, instagram: insta(d), vues: d.vues || "", vertical: Boolean(d.vertical), image, fiche: f.url.slice(1) };
+    }));
+    const autres = enligne.groupes.flatMap((g) => g.films).map((f) => ({ cle: f.lien, titre: f.titre, client: f.client || "", annee: "", lien: f.lien, instagram: "", vues: "", vertical: false, image: "", fiche: "" }));
+    return `<script type="application/json" id="catalogue-films">${JSON.stringify([...duSite.filter(Boolean), ...autres]).replace(/</g, "\\u003c")}</script>`;
+  });
   cfg.addAsyncShortcode("ogimage", async (src, base) => {
     const file = path.join(".", String(src || "").replace(/^\//, ""));
     if (!src || !fs.existsSync(file)) return "";

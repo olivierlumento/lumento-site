@@ -1,0 +1,16 @@
+---
+layout: layouts/base.njk
+permalink: /selection/
+titrePage: Une sélection de films | Lumento
+description: "Une sélection de films produits par Lumento."
+horsIndex: true
+eleventyExcludeFromCollections: true
+---
+<link rel="stylesheet" href="/assets/selection.css">
+<div id="sel-page" hidden>
+<section class="cadre sel-tete"><h1 id="sel-titre"></h1><p id="sel-mot" class="chapeau"></p></section>
+<section id="sel-films" class="cadre sel-films" aria-label="Films de la sélection"></section>
+</div>
+<section id="sel-vide" class="cadre page"><h1>Cette sélection est incomplète</h1><p class="chapeau">Le lien a peut-être été coupé à l’envoi. Demandez-nous de vous le renvoyer, ou parcourez tous nos films.</p><p><a class="lien" href="/films/">Voir les films</a></p></section>
+{% catalogue collections.films, enligne %}
+<script src="/assets/selection.js"></script>

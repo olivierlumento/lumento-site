@@ -1,0 +1,38 @@
+/* Pages /selection/ (ce que voit le client) et /selection/composer/ (préparation) */
+[hidden]{display:none!important}
+.sel-tete{padding-block:48px 56px;display:grid;gap:20px}.sel-tete .chapeau{white-space:pre-line;overflow-wrap:anywhere}
+.sel-films{display:grid;gap:72px;padding-bottom:96px}
+.sel-film{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:24px 48px;align-items:end;scroll-margin-top:24px}
+.sel-film h2{font-size:clamp(26px,2.6vw,34px);overflow-wrap:anywhere}
+.sel-film .infos{display:grid;gap:8px;align-content:end}
+.sel-film .vues{font-size:clamp(26px,2.6vw,34px);font-weight:500;line-height:1.2;letter-spacing:-.02em;color:var(--rouge);margin-top:16px}
+.sel-film .liens{margin-top:8px}
+.sel-film.vertical .ecran{display:flex;justify-content:center;background:var(--fond)}
+.sel-film.vertical .video{width:min(100%,360px);aspect-ratio:9/16}
+.sel-film.vertical .video.ig{width:min(100%,420px);aspect-ratio:auto;height:min(760px,88vh)}
+button.video{width:100%;border:0;padding:0;font:inherit;text-align:left;cursor:pointer;color:inherit}
+button.video img{position:absolute;inset:0;width:100%;height:100%}
+button.video .mot{position:absolute;inset:24px 24px 80px;display:flex;align-items:center;justify-content:center;text-align:center;background:none;padding:0;font-size:25px;line-height:1.3;font-weight:500;overflow-wrap:anywhere}
+button.video:focus-visible{outline:3px solid var(--rouge);outline-offset:3px}
+@media (max-width:760px){.sel-film{grid-template-columns:minmax(0,1fr)}.sel-films{gap:56px}}
+
+.comp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 64px;align-items:start;padding-bottom:88px}
+@media (max-width:860px){.comp{grid-template-columns:minmax(0,1fr)}}
+.comp>div{display:grid;gap:20px;min-width:0}
+.comp label{display:grid;gap:6px;font-size:15px;color:var(--gris)}
+.comp input,.comp textarea{width:100%;min-height:44px;border:1px solid #8a8a88;border-radius:0;background:#fff;color:var(--encre);padding:10px 12px;font:inherit;font-size:17px}
+.comp textarea{min-height:96px;resize:vertical}
+.comp :is(input,textarea,button):focus-visible{outline:2px solid var(--rouge);outline-offset:2px}
+.comp button,.sel-avis button{min-height:44px;border:1px solid var(--encre);background:#fff;color:var(--encre);font:inherit;font-weight:500;padding:8px 18px;cursor:pointer}
+.comp button:disabled{opacity:.35;cursor:default}
+.comp button.fort{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.comp .boutons{display:flex;flex-wrap:wrap;gap:12px}
+.comp li{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:6px 14px;align-items:center;border-top:1px solid var(--trait);padding-block:12px}
+.comp li .mini{width:88px;height:50px;background:var(--fond) center/cover;font-size:13px;display:grid;place-items:center;color:var(--gris)}
+.comp li strong{font-weight:500;line-height:1.3;display:block;overflow-wrap:anywhere}.comp li .gris{font-size:15px}
+.comp li button{padding:0 12px}.comp li .plein{grid-column:1/-1}
+.comp details{border-top:1px solid var(--trait);padding-top:16px}.comp summary{cursor:pointer;font-weight:500;min-height:44px;padding-block:8px}
+.comp details form{display:grid;gap:14px}
+#catalogue{max-height:640px;overflow-y:auto;padding-right:8px}
+.sel-avis{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:5;display:flex;gap:16px;align-items:center;width:max-content;max-width:calc(100vw - 32px);background:var(--encre);color:#fff;padding:10px 20px}
+@media (max-width:760px){#choisis li{grid-template-columns:88px minmax(0,1fr)}#choisis li .boutons{grid-column:1/-1}}

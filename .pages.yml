@@ -21,6 +21,7 @@ content:
       - { name: realisation, label: Réalisation, type: string }
       - { name: video, label: Lien de la vidéo, type: string, description: "Vimeo ou YouTube. Attention, ce lien devient public." }
       - { name: vu, label: Où il a été vu, type: string }
+      - { name: vues, label: Audience, type: string, description: "Facultatif. Ex. 1,2 M de vues sur Instagram. Reprise dans les sélections envoyées aux clients." }
       - { name: vertical, label: Film vertical, type: boolean, description: "Coche pour un film de réseaux sociaux : les images s’affichent en hauteur." }
       - { name: vignette, label: Vignette, type: image, description: "Facultatif. Image 16/9 pour les listes de films, sinon la première photo." }
       - { name: photos, label: Photos, type: object, list: true, description: "La première sert d’image principale.", fields: [{ name: image, label: Image, type: image }, { name: legende, label: Légende, type: string }] }
